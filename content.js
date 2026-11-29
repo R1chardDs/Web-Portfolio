@@ -1236,70 +1236,118 @@ window.PORTFOLIO = {
         "https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/week-3-world-champs-26---richard-ampie/4993293",
     },
     {
-      id: "logistics-delivery",
-      topics: ["logistics", "operations"],
-      inquiry: ["Quiero identificar en qué etapa se atrasan los pedidos y dónde intervenir primero.", "I’d like to identify where orders fall behind and which delivery bottleneck to address first."],
-      category: "business",
-      title: [
-        "Logística y desempeño de entregas",
-        "Logistics & Delivery Performance"
+      "id": "logistics-delivery",
+      "topics": [
+        "logistics",
+        "operations"
       ],
-      tag: [
-        "Cadena de suministro · Olist",
-        "Supply chain · Olist"
+      "inquiry": [
+        "Quiero identificar dónde se atrasan los pedidos.",
+        "I’d like to identify where orders fall behind."
       ],
-      desc: [
-        "¿Dónde se atrasan los pedidos y qué compromisos de entrega merecen una revisión?",
-        "Where do orders fall behind and which delivery commitments need attention?"
+      "category": "business",
+      "title": [
+        "Logística y desempeño de entregas de Olist",
+        "Olist Logistics and Delivery Performance"
       ],
-      question: [
-        "¿En qué etapas del pedido conviene intervenir para mejorar la confiabilidad de las entregas?",
-        "Where in the order lifecycle should a logistics team investigate unreliable deliveries?"
+      "tag": [
+        "Olist · Tablero operativo",
+        "Olist · Operational dashboard"
       ],
-      approach: [
-        "El análisis recorre pedidos, tiempos de entrega y cumplimiento de compromisos con datos históricos de comercio electrónico de Olist.",
-        "The analysis follows order fulfillment, delivery times and service commitments using historical e-commerce data from Olist."
+      "desc": [
+        "El tablero operativo combina tendencias mensuales, rutas y etapas de entrega. Usa los mismos pedidos que el informe editorial de Olist.",
+        "Explore monthly trends, routes and delivery stages in an operational dashboard built from the same orders as the Olist Delivery Field Report."
       ],
-      value: [
-        "Permite priorizar cuellos de botella y evaluar cómo la puntualidad de las entregas se relaciona con la experiencia del cliente.",
-        "The report supports prioritizing bottlenecks and examining how delivery reliability relates to customer experience."
+      "question": [
+        "¿Cómo pudieron acelerarse las entregas mientras aumentaban los atrasos?",
+        "How did deliveries get faster while more orders missed their promised date?"
       ],
-      img: "assets/logistics-delivery.webp",
-      url: null,
-      upcoming: true
+      "approach": [
+        "Preparé 99.092 pedidos del dataset público de Olist con Python, Parquet y DAX. Al combinar artículos, pagos y reseñas, conté cada pedido una sola vez. La cabecera navy y los indicadores compactos dan paso a tendencias, etapas y tablas filtrables por ruta, demanda y reseña.",
+        "I prepared 99,092 orders from Olist’s public dataset using Python, Parquet and DAX. I combined items, payments and reviews while counting each order once. A navy header and compact KPIs lead into monthly trends, delivery stages and filterable detail by route, demand and customer review."
+      ],
+      "value": [
+        "Al comparar enero–agosto de 2017 con los mismos meses de 2018, la mediana bajó de 10,4 a 9,5 días y la tasa de entregas tardías subió del 3,5 % al 7,7 %.",
+        "Comparing January–August 2017 with the same months in 2018, median delivery time fell from 10.4 to 9.5 days while the late-delivery rate rose from 3.5% to 7.7%."
+      ],
+      "img": "assets/olist-dashboard.png",
+      "url": "https://app.fabric.microsoft.com/view?r=eyJrIjoiMjgwNzg3YWEtMTE4Mi00ZDFhLTg4ODEtNjY1YWQ5OTI3MGNhIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
     },
     {
-      id: "service-desk",
-      topics: ["service", "operations"],
-      inquiry: ["Quiero revisar tiempos de resolución y carga de trabajo para mejorar la atención de tickets.", "I’d like to review resolution times and workload to improve how we handle support tickets."],
-      category: "business",
-      title: [
-        "Mesa de servicio y eficiencia operativa",
-        "Service Desk & Operational Efficiency"
+      "id": "olist-field-report",
+      "topics": [
+        "logistics",
+        "operations"
       ],
-      tag: [
-        "Operaciones de TI · Mesa de servicio",
+      "inquiry": [
+        "Quiero identificar dónde se atrasan los pedidos.",
+        "I’d like to identify where orders fall behind."
+      ],
+      "category": "business",
+      "title": [
+        "Olist · El recorrido de una entrega",
+        "Olist Delivery Field Report"
+      ],
+      "tag": [
+        "Olist · Narrativa visual",
+        "Olist · Visual storytelling"
+      ],
+      "desc": [
+        "Los mismos datos del tablero operativo de Olist cuentan otra historia. Seguí un pedido desde la compra hasta la puerta y simulá un tránsito más corto.",
+        "Follow an order from purchase to doorstep and simulate a shorter transit time. This illustrated report uses the same dataset as the Olist operational dashboard."
+      ],
+      "question": [
+        "¿Cuántos pedidos habrían llegado a tiempo con un tránsito más corto?",
+        "How many orders could have met their original delivery promise with a shorter transit time?"
+      ],
+      "approach": [
+        "Usé un fondo marfil, controles verde oscuro y terracota para señalar la etapa activa. Los marcadores nativos de Power BI sincronizan la ilustración, el botón, el título y el gráfico. Las tarjetas HTML emparejan cada indicador con el gráfico que lo explica.",
+        "I used warm ivory, deep green controls and terracotta to identify the active stage. Native Power BI bookmarks keep the illustration, selected button, title and chart in sync. HTML cards pair each metric with the chart that explains it."
+      ],
+      "value": [
+        "En una simulación histórica, acortar el tránsito hasta 24 horas habría permitido que 820 pedidos tardíos cumplieran la fecha prometida.",
+        "In one historical simulation, cutting up to 24 hours from transit would have brought 820 late orders within their original promised dates."
+      ],
+      "img": "assets/olist-field-report.png",
+      "url": "https://app.fabric.microsoft.com/view?r=eyJrIjoiOWJlZTlhZjktZmVlMS00ZDk3LTlhOWEtNDEyZDljMWU3ZWM1IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
+    },
+    {
+      "id": "service-desk",
+      "topics": [
+        "service",
+        "operations"
+      ],
+      "inquiry": [
+        "Quiero revisar la demanda y los tiempos de soporte.",
+        "I’d like to review support demand and resolution times."
+      ],
+      "category": "business",
+      "title": [
+        "Desempeño de la mesa de soporte y eficiencia operativa",
+        "Service Desk Performance & Operational Efficiency"
+      ],
+      "tag": [
+        "Operaciones de TI · Mesa de soporte",
         "IT operations · Service desk"
       ],
-      desc: [
-        "¿Dónde se acumulan los tickets y cómo distribuir la carga para mejorar la atención?",
-        "Where do tickets accumulate, and how should the team distribute its workload?"
+      "desc": [
+        "El historial de 19.319 tickets permite comparar demanda y capacidad, localizar esperas y decidir qué casos investigar.",
+        "The histories of 19,319 tickets show whether support is keeping up with demand, where delays build and which cases warrant investigation."
       ],
-      question: [
-        "¿Qué parte del ciclo de atención requiere más capacidad o una revisión del proceso?",
-        "Which stage of ticket handling needs more capacity or a change in process?"
+      "question": [
+        "¿Cuántos tickets seguían abiertos al cierre de cada mes, incluidas las reaperturas?",
+        "How many tickets were still open at each month-end, including reopened cases?"
       ],
-      approach: [
-        "El análisis usa datos históricos de mesa de ayuda para estudiar demanda, primera respuesta, resolución y distribución de trabajo a lo largo del ciclo del ticket.",
-        "The analysis uses historical help desk data to examine demand, first response, resolution and workload distribution across the ticket lifecycle."
+      "approach": [
+        "Reconstruí el historial con los cambios de estado y asignación de Help Desk Tickets v3, publicado en Mendeley Data. Cada ticket se cuenta una sola vez. Executive Overview compara entradas y resoluciones y muestra por separado el inventario al cierre. Las tarjetas HTML incluyen el período anterior. Demand & Capacity combina barras de antigüedad con un mapa de calor por día y hora.",
+        "I reconstructed each ticket’s history from status and assignment changes in Help Desk Tickets v3 on Mendeley Data, counting each ticket once. Executive Overview compares arrivals with resolutions and tracks month-end backlog separately. HTML cards include prior-period context. Demand & Capacity pairs backlog age bands with a day-and-hour heatmap of incoming requests."
       ],
-      value: [
-        "Ayuda a priorizar mejoras de servicio y a decidir dónde reasignar recursos según la demanda y los tiempos de atención.",
-        "Service managers can prioritize improvements and decide where to reallocate resources based on demand and handling times."
+      "value": [
+        "Resolution Performance usa la mediana, el P90 y una curva acumulada para explorar objetivos de SLA simulados. En la cohorte de 2022, el estado Waiting concentró el 44,2 % del tiempo observado en intervalos completos de estados no terminales. Ticket Lifecycle muestra rutas y transiciones. Handoffs & Rework compara casos similares con y sin reasignaciones. Quality & Evidence muestra la cobertura de la muestra junto con las evaluaciones gerenciales. La paleta ciruela guía la lectura sobre fondo cálido, los marcadores abren navegación, filtros y ayuda, y los tooltips conservan el contexto de cada fila.",
+        "Resolution Performance uses the median for a typical case, P90 for slower cases and a cumulative distribution to explore simulated SLA targets. In the 2022 cohort, Waiting accounted for 44.2% of observed time across complete intervals in nonterminal states. Ticket Lifecycle pairs time by status with routes and transitions. Handoffs & Rework compares similar tickets with and without reassignment. Quality & Evidence shows sample coverage alongside management assessments. Plum accents guide the eye on a warm background. Bookmarks open navigation, filters and help, and row tooltips retain context."
       ],
-      img: "assets/service-desk.webp",
-      url: null,
-      upcoming: true
+      "img": "assets/service-desk-performance.png",
+      "url": "https://app.fabric.microsoft.com/view?r=eyJrIjoiYTNhMDc4NWQtOTRhYS00ZTM0LWFhOTgtNzgzYzM0ZmU1YjIzIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
     },
   ],
   recognition:
