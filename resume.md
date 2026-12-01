@@ -4,7 +4,7 @@
 
 Nicaragua · Remote collaboration · Español / English (C1)
 
-[Email](mailto:rampiechamorro14@gmail.com) · [LinkedIn](https://www.linkedin.com/in/richard-ampie-218a07247/) · [GitHub](https://github.com/R1chardDs)
+[Email](mailto:richard@richardampie.com) · [LinkedIn](https://www.linkedin.com/in/richard-ampie-218a07247/) · [GitHub](https://github.com/R1chardDs)
 
 ## Professional profile
 

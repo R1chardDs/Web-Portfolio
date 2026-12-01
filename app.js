@@ -1,7 +1,7 @@
 "use strict";
 
 function buildInquiryMailto(subject, body) {
-  return `mailto:rampiechamorro14@gmail.com?subject=${encodeURIComponent(subject.trim().replace(/[\r\n]+/g, " "))}&body=${encodeURIComponent(body.trim().replace(/\r?\n/g, "\r\n"))}`;
+  return `mailto:richard@richardampie.com?subject=${encodeURIComponent(subject.trim().replace(/[\r\n]+/g, " "))}&body=${encodeURIComponent(body.trim().replace(/\r?\n/g, "\r\n"))}`;
 }
 
 (() => {
@@ -55,7 +55,7 @@ function buildInquiryMailto(subject, body) {
     if (draftMessage.value === draftDefaults.body) draftMessage.value = body;
     draftDefaults = { subject, body };
     const email = document.querySelector('.contact-actions a[href^="mailto:"]');
-    email.href = title ? buildInquiryMailto(draftSubject.value, draftMessage.value) : "mailto:rampiechamorro14@gmail.com";
+    email.href = title ? buildInquiryMailto(draftSubject.value, draftMessage.value) : "mailto:richard@richardampie.com";
   }
 
   function updateThemeControl() {
