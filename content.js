@@ -1236,6 +1236,159 @@ window.PORTFOLIO = {
         "https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/week-3-world-champs-26---richard-ampie/4993293",
     },
     {
+      "id": "retail-inventory",
+      "category": "business",
+      "topics": [
+        "operations",
+        "logistics"
+      ],
+      "title": [
+        "Retail Inventory Intelligence",
+        "Retail Inventory Intelligence"
+      ],
+      "tag": [
+        "Retail · Tablero operativo",
+        "Retail · Operational dashboard"
+      ],
+      "desc": [
+        "¿Qué tienda o producto necesita atención hoy? Pasá del inventario de la red a una excepción por tienda y SKU para comparar reposición y traslado.",
+        "Which store or product needs attention today? Start with network inventory, find an exception at a specific store, then compare replenishment and transfer options."
+      ],
+      "question": [
+        "¿Qué conviene revisar antes de hacer un pedido de compra?",
+        "What should a planner check before placing a purchase order?"
+      ],
+      "approach": [
+        "Con Python y DuckDB convertí intervalos de inventario en saldos diarios y los alineé con las ventas por fecha, tienda y producto. La muestra de Jimmy Smith en Mendeley Data cubre 40 tiendas y 2.326 productos. Separé los ceros registrados de los saldos ausentes o negativos y usé el último saldo observado de cada semana.",
+        "Using Python and DuckDB, I turned inventory intervals into daily balances and matched them to sales by date, store and product. Jimmy Smith’s dataset on Mendeley Data covers 40 stores and 2,326 products. I kept recorded zeros separate from missing or negative balances and used the last observed balance each week."
+      ],
+      "value": [
+        "Los filtros y fichas de detalle conectan cada alerta con el pronóstico semanal y la concentración de ventas. Validé el pronóstico de ventas observadas con semanas reservadas para prueba. Este tablero comparte modelo semántico con la edición editorial.",
+        "Filters and detail cards connect each exception to the weekly forecast and the products driving sales. I tested the observed-sales forecast on held-out weeks. This dashboard shares its semantic model with the editorial edition."
+      ],
+      "inquiry": [
+        "¿Qué conviene revisar antes de hacer un pedido de compra?",
+        "What should a planner check before placing a purchase order?"
+      ],
+      "img": "assets/retail-inventory.png",
+      "url": "https://app.powerbi.com/view?r=eyJrIjoiN2I1NGIxNWQtZDQ0YS00ODhmLWJmNmQtOWRhMzk5MzBjYmRkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
+    },
+    {
+      "id": "retail-inventory-editorial",
+      "category": "business",
+      "topics": [
+        "operations",
+        "logistics"
+      ],
+      "title": [
+        "Retail Inventory Intelligence Editorial",
+        "Retail Inventory Intelligence Editorial"
+      ],
+      "tag": [
+        "Retail · Narrativa visual",
+        "Retail · Visual storytelling"
+      ],
+      "desc": [
+        "En 2.497 de los 2.784 casos con saldo cero, otra tienda tenía el mismo producto. ¿Dónde conviene evaluar un traslado antes de comprar?",
+        "In 2,497 of 2,784 store–product pairs with a recorded zero, another store had the item in stock. Where is a transfer worth exploring before buying more?"
+      ],
+      "question": [
+        "¿Qué faltantes locales podrían atenderse con inventario de la red?",
+        "Which local shortages could be addressed with stock already in the network?"
+      ],
+      "approach": [
+        "Reutilicé el modelo semántico del tablero operativo de Retail Inventory Intelligence para contar la historia desde la tienda. Los puntos interactivos de las ilustraciones abren el gráfico, escenario o detalle que respalda cada hallazgo. Fuente: Jimmy Smith, Mendeley Data.",
+        "I reused the operational Retail Inventory Intelligence dashboard’s semantic model to tell the story from the store’s perspective. Interactive points on the illustrations open the chart, scenario or detail behind each finding. Data by Jimmy Smith, Mendeley Data."
+      ],
+      "value": [
+        "El recorrido ayuda a priorizar candidatos para redistribución. Como la fuente carece de plazos de entrega e historial de traslados, presenté la reposición y los movimientos entre tiendas como simulaciones configurables.",
+        "The report helps planners shortlist transfer candidates. Because the source lacks lead times and historical transfers, replenishment and redistribution are presented as configurable simulations."
+      ],
+      "inquiry": [
+        "¿Qué faltantes locales podrían atenderse con inventario de la red?",
+        "Which local shortages could be addressed with stock already in the network?"
+      ],
+      "img": "assets/retail-inventory-editorial.png",
+      "url": "https://app.powerbi.com/view?r=eyJrIjoiMzRiMDMyOGQtNzE1ZC00YWU1LTg2ODQtY2RmMDhiNzQ3YjIzIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
+    },
+    {
+      "id": "inside-the-warehouse",
+      "category": "business",
+      "topics": [
+        "finance",
+        "operations",
+        "logistics"
+      ],
+      "title": [
+        "Inside the Warehouse | Wide World Importers",
+        "Inside the Warehouse | Wide World Importers"
+      ],
+      "tag": [
+        "Almacén · Capital de trabajo",
+        "Warehouse · Working capital"
+      ],
+      "desc": [
+        "Una maqueta interactiva del almacén conecta el capital invertido en inventario con decisiones de compra, surtido y control.",
+        "An interactive warehouse map connects the capital tied up in stock to purchasing, assortment and inventory controls."
+      ],
+      "question": [
+        "¿Qué productos concentran las ventas y qué saldos necesitan conciliación?",
+        "Which products account for most sales, and which balances need reconciliation?"
+      ],
+      "approach": [
+        "Preparé en Python y DuckDB la base transaccional simulada de Wide World Importers, de Microsoft. Conservé el detalle de movimientos, órdenes y facturas para evitar duplicados y valoré las existencias al último costo registrado al corte. La maqueta abre cinco capítulos sobre capital de trabajo, proveedores, disponibilidad, rentabilidad por producto y controles.",
+        "I prepared Microsoft’s simulated Wide World Importers transactions in Python and DuckDB, preserving the detail of movements, orders and invoices to avoid double counting. I valued stock at the last recorded cost as of the reporting date. The warehouse map opens five chapters covering working capital, suppliers, availability, product profitability and controls."
+      ],
+      "value": [
+        "Un Pareto muestra que 71 de 227 productos concentran el 80 % de las ventas. Un puente de conciliación explica los saldos iniciales inferidos que conviene revisar, y el glosario documenta los límites de cada métrica.",
+        "A Pareto chart shows that 71 of 227 products account for 80% of sales. A reconciliation bridge explains the inferred opening balances flagged for review, and an interactive glossary documents the limits of each metric."
+      ],
+      "inquiry": [
+        "¿Qué productos concentran las ventas y qué saldos necesitan conciliación?",
+        "Which products account for most sales, and which balances need reconciliation?"
+      ],
+      "img": "assets/inside-the-warehouse.png",
+      "url": "https://app.powerbi.com/view?r=eyJrIjoiYTM0MDM2NmItMjY0ZS00ZWI1LTk0MzgtMTI2YmZkMTk2MGMwIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
+    },
+    {
+      "id": "the-batch-trail",
+      "category": "business",
+      "topics": [
+        "operations",
+        "logistics"
+      ],
+      "title": [
+        "The Batch Trail | Trazabilidad e inventario farmacéutico",
+        "The Batch Trail | Pharmacy Inventory and Batch Traceability"
+      ],
+      "tag": [
+        "Farmacia · Trazabilidad por lote",
+        "Pharmacy · Batch traceability"
+      ],
+      "desc": [
+        "En 2025, 348 líneas de venta quedaron registradas después del vencimiento documentado. Desde cada alerta se puede revisar la factura, el lote y la fecha.",
+        "In 2025, 348 sales lines were recorded after the documented expiry date. Each flag points reviewers to the invoice, batch and date to verify."
+      ],
+      "question": [
+        "¿Hasta dónde se puede seguir un lote con los registros de la farmacia?",
+        "How far can a pharmacy trace a batch using its existing records?"
+      ],
+      "approach": [
+        "Analicé más de 1,4 millones de registros de ventas y movimientos de IRPD v2, de una farmacia de Java Central, Indonesia. Al cotejar archivos originales y procesados, recuperé la ubicación de cada movimiento. Reconstruir saldos por producto, unidad y ubicación redujo de 89.278 a 132 los saltos entre saldos consecutivos.",
+        "I analyzed over 1.4 million sales and movement records from IRPD v2, from a pharmacy in Central Java, Indonesia. Matching the original and processed files recovered each movement’s location. Rebuilding balances by product, unit and location reduced discontinuities between consecutive balances from 89,278 to 132."
+      ],
+      "value": [
+        "Seis capítulos conectan vencimientos, disponibilidad, movimientos, compras y demanda. Sobre una paleta verde y marfil, los acentos ámbar y terracota guían desde las tendencias mensuales hasta las colas de revisión y el registro individual. Reconstruir existencias por lote requeriría saldos iniciales y movimientos identificados por lote.",
+        "Six chapters connect expiry dates, availability, movements, purchasing and demand. Amber and terracotta accents on green and ivory guide readers from monthly trends to review queues and individual records. Reconstructing stock by batch would require opening balances and movements identified at batch level."
+      ],
+      "inquiry": [
+        "¿Hasta dónde se puede seguir un lote con los registros de la farmacia?",
+        "How far can a pharmacy trace a batch using its existing records?"
+      ],
+      "img": "assets/the-batch-trail.png",
+      "url": "https://app.powerbi.com/view?r=eyJrIjoiNmQ1Y2UwYjAtYzY3YS00ZjM3LWIzZDYtYTAyMzRmNGYxNTgyIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
+    },
+    {
       "id": "logistics-delivery",
       "topics": [
         "logistics",
