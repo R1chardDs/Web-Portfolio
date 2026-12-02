@@ -163,9 +163,16 @@ function buildInquiryMailto(subject, body) {
     document.querySelector('meta[name="description"]').content =
       tr("meta.description");
     const cardImage = new URL(
-      language === "es" ? "assets/social-card.png" : "assets/social-card-en.png",
+      language === "es" ? "assets/social-card-es.png" : "assets/social-card-en.png",
       document.querySelector('link[rel="canonical"]').href,
     ).href;
+    const headerCv = document.querySelector(".header-cv");
+    headerCv.href =
+      language === "es"
+        ? "assets/Richard-Ampie-CV-ES.pdf"
+        : "assets/Richard-Ampie-CV-EN.pdf";
+    headerCv.lang = language;
+    headerCv.hreflang = language;
     for (const [field, value] of Object.entries({
       title: document.title,
       description: tr("meta.description"),
