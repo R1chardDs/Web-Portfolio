@@ -146,7 +146,7 @@ function buildInquiryMailto(subject, body) {
       <div class="dialog-body"><p class="eyebrow">${escape(localized(p.tag))}</p>
       <h2 id="dialog-title">${escape(localized(p.title))}</h2>
       ${section("project.challenge", "question")}${section("project.approach", "approach")}${section("project.value", "value")}
-      ${sourceNote}<div class="dialog-actions">${primaryAction}
+      ${sourceNote}${p.sourceUrl ? `<p class="case-source"><a class="text-link" href="${escape(p.sourceUrl)}" target="_blank" rel="noopener noreferrer">NYC Open Data ↗</a></p>` : ""}<div class="dialog-actions">${primaryAction}
       ${p.community ? `<a class="text-link" href="${escape(p.community)}" target="_blank" rel="noopener noreferrer">${escape(tr("project.community"))}</a>` : ""}</div>
       <a class="text-link case-inquiry" href="#contact-draft" data-inquiry="${escape(p.id)}">${escape(tr("case.inquire"))}</a></div>`;
     document

@@ -80,6 +80,7 @@ window.PORTFOLIO = {
       "gallery.craft": "Concursos y exploraciones ↓",
       "gallery.all": "Todos los temas",
       "gallery.strategy": "Dirección",
+      "gallery.hr": "Recursos humanos",
       "gallery.finance": "Finanzas",
       "gallery.commercial": "Comercial",
       "gallery.operations": "Operaciones y experiencia del cliente",
@@ -376,6 +377,7 @@ window.PORTFOLIO = {
       "gallery.craft": "Competitions and explorations ↓",
       "gallery.all": "All topics",
       "gallery.strategy": "Strategy",
+      "gallery.hr": "Human resources",
       "gallery.finance": "Finance",
       "gallery.commercial": "Commercial",
       "gallery.operations": "Operations & customer experience",
@@ -789,7 +791,7 @@ window.PORTFOLIO = {
         "In 2025 the group earned $3.83B in revenue at a 32.2% operating margin. Pebble & Pine reached 28.2%, compared with 34.7% for P&K Select. Growth comparisons start in 2022 to account for the 2021 recovery."
       ],
       img: "assets/group-performance.webp",
-      url: null
+      url: "https://app.fabric.microsoft.com/view?r=eyJrIjoiZjlhMmFhOWQtOGFmOC00MTdjLTg3ZjctNzNjZWMwZGQ2YTU5IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
     },
     {
       id: "pebble-pine",
@@ -1234,6 +1236,157 @@ window.PORTFOLIO = {
       category: "champs",
       community:
         "https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/week-3-world-champs-26---richard-ampie/4993293",
+    },
+    {
+      "id": "nyc-payroll",
+      "category": "business",
+      "topics": [
+        "hr",
+        "finance"
+      ],
+      "title": [
+        "Nómina y compensación",
+        "Payroll & Compensation Intelligence"
+      ],
+      "tag": [
+        "Gestión laboral · Ciudad de Nueva York",
+        "Workforce analytics · New York City"
+      ],
+      "desc": [
+        "¿Qué explica el crecimiento de la nómina de Nueva York? En el ejercicio 2024, los pagos sumaron USD 35.680 millones, un 14,7 % más que el año anterior.",
+        "What drove New York City’s payroll growth? Recorded pay reached $35.68 billion in FY2024, up 14.7% year over year."
+      ],
+      "question": [
+        "¿Cuánto del cambio proviene del salario regular, las horas extra y otras compensaciones?",
+        "How much of the change came from regular pay, overtime and other compensation?"
+      ],
+      "approach": [
+        "Agregué Citywide Payroll Data de NYC Open Data por ejercicio, agencia y modalidad de pago para 2014–2024, sin nombres ni identificadores individuales. Ante el cambio de registro de horas de 2023, mantuve la serie en dólares y separé los períodos comparables para las tasas por hora.",
+        "I aggregated NYC Open Data’s Citywide Payroll Data by fiscal year, agency and pay basis for FY2014–FY2024, excluding names and individual identifiers. When hours reporting changed in FY2023, I retained the dollar series and separated comparable periods for hourly rates."
+      ],
+      "value": [
+        "Una cascada atribuye el cambio a cada componente. Los escenarios permiten explorar cuánto variaría el gasto bajo distintos supuestos.",
+        "A waterfall attributes the change to each pay component. Scenario controls let budget planners explore how spending responds to different assumptions."
+      ],
+      "inquiry": [
+        "¿Cuánto del cambio proviene del salario regular, las horas extra y otras compensaciones?",
+        "How much of the change came from regular pay, overtime and other compensation?"
+      ],
+      "img": "assets/nyc-payroll.png",
+      "url": "https://app.fabric.microsoft.com/view?r=eyJrIjoiNjFhOGM4YTMtMjc1Ny00YmViLTkzNjItOGMwZDEyYjNjOTYxIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9",
+      "sourceUrl": "https://data.cityofnewyork.us/City-Government/Citywide-Payroll-Data-Fiscal-Year/k397-673e"
+    },
+    {
+      "id": "talent-acquisition",
+      "category": "business",
+      "topics": [
+        "hr"
+      ],
+      "title": [
+        "Adquisición de talento y reclutamiento",
+        "Talent Acquisition & Recruitment Intelligence"
+      ],
+      "tag": [
+        "Talento · Datos sintéticos",
+        "Talent analytics · Synthetic data"
+      ],
+      "desc": [
+        "Entre 2021 y 2025, 2.846 personas presentaron 4.999 solicitudes. El reporte sigue la demanda por vacante y la espera hasta la primera entrevista programada.",
+        "From 2021 to 2025, 2,846 people submitted 4,999 applications. Explore demand per opening and the wait until the first scheduled interview."
+      ],
+      "question": [
+        "¿Cuánto esperan los candidatos y en qué proporción de solicitudes podemos medirlo?",
+        "How long do candidates wait, and for what share of applications can we measure that wait?"
+      ],
+      "approach": [
+        "Preparé HR Sample Database v2, de datos sintéticos, en SQLite. Conservé por separado vacantes, solicitudes y tareas de incorporación, y distinguí la fecha de actividad de la cohorte de publicación. Elegí la primera cita válida de cada solicitud y medí la cobertura sobre el total.",
+        "I prepared the synthetic HR Sample Database v2 in SQLite, preserving separate records for openings, applications and onboarding tasks. Filters distinguish activity dates from posting cohorts. I selected the first valid appointment per application and measured coverage across all applications."
+      ],
+      "value": [
+        "El histograma sitúa la mediana y el percentil 90 dentro de las esperas medibles. La incorporación histórica tiene su propia página porque la fuente carece de un vínculo verificable entre candidatos y empleados.",
+        "A histogram places the median and 90th percentile within the distribution of measurable waits. Historical onboarding has its own page because the source lacks a verifiable link between applicants and employees."
+      ],
+      "inquiry": [
+        "¿Cuánto esperan los candidatos y en qué proporción de solicitudes podemos medirlo?",
+        "How long do candidates wait, and for what share of applications can we measure that wait?"
+      ],
+      "img": "assets/talent-acquisition.png",
+      "url": "https://app.fabric.microsoft.com/view?r=eyJrIjoiM2NiN2NkZDYtMWFlMS00NzhlLTkzNmYtOGZiYWU0MDljNmZmIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
+    },
+    {
+      "id": "talent-development",
+      "category": "business",
+      "topics": [
+        "hr"
+      ],
+      "title": [
+        "Desempeño y desarrollo del talento",
+        "Talent Performance & Development Monitor"
+      ],
+      "tag": [
+        "Talento · Datos sintéticos",
+        "Talent analytics · Synthetic data"
+      ],
+      "desc": [
+        "Explorá evaluaciones, objetivos, capacitación y competencias por departamento. La distribución de las calificaciones da contexto al promedio.",
+        "Explore reviews, goals, training and recorded skills by department. The rating distribution puts each period’s average in context."
+      ],
+      "question": [
+        "¿Cómo se comparan las evaluaciones más cercanas al inicio y al final de un curso?",
+        "How do the reviews closest to course enrollment and completion compare?"
+      ],
+      "approach": [
+        "En SQLite preparé la edición sintética 1M de HR Sample Database v2 y conservé el detalle de evaluaciones, objetivos, inscripciones y competencias. Seleccioné una inscripción elegible por empleado, excluí cursos solapados y emparejé las evaluaciones más cercanas hasta 180 días antes de la inscripción y hasta 180 días después de completar el curso.",
+        "I prepared the synthetic 1M edition of HR Sample Database v2 in SQLite, preserving the detail of reviews, goals, enrollments and skills. I selected one eligible enrollment per employee, excluded overlapping enrollments and paired the nearest reviews within 180 days before enrollment and 180 days after completion."
+      ],
+      "value": [
+        "La comparación describe las calificaciones observadas. Las tablas por departamento permiten investigar los patrones sin atribuir los cambios al curso.",
+        "The comparison describes observed ratings. Department tables let managers investigate patterns without attributing changes to training."
+      ],
+      "inquiry": [
+        "¿Cómo se comparan las evaluaciones más cercanas al inicio y al final de un curso?",
+        "How do the reviews closest to course enrollment and completion compare?"
+      ],
+      "img": "assets/talent-development.png",
+      "url": "https://app.fabric.microsoft.com/view?r=eyJrIjoiMjY2ZjNlZDAtZmI5NS00YTNhLWJlYTMtNjY4ZjlhZTE3YjJkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
+    },
+    {
+      "id": "workforce-overtime",
+      "category": "business",
+      "topics": [
+        "hr",
+        "operations"
+      ],
+      "title": [
+        "Capacidad laboral y horas extra",
+        "Workforce Capacity & Overtime Monitor"
+      ],
+      "tag": [
+        "Gestión laboral · Ciudad de Nueva York",
+        "Workforce analytics · New York City"
+      ],
+      "desc": [
+        "¿Qué agencias concentran más horas extra y qué grupos recurren a ellas año tras año? El reporte cruza volumen, dependencia y cobertura de los registros.",
+        "Which agencies account for the most overtime, and which groups rely on it year after year? Explore workload alongside dependency and data coverage."
+      ],
+      "question": [
+        "¿Dónde se repite la dependencia y cómo cambiaría el costo bajo otros supuestos?",
+        "Where does overtime dependency recur, and how sensitive is cost to different assumptions?"
+      ],
+      "approach": [
+        "Agregué la nómina pública de Nueva York de FY2014 a FY2024 por ejercicio, agencia y grupo laboral. Separé las horas observadas de las elegibles para medir dependencia. Estimé tarifas únicamente con registros que emparejan horas y pagos positivos.",
+        "I aggregated New York City’s public payroll for FY2014–FY2024 by fiscal year, agency and workforce group. I separated observed hours from those eligible for measuring dependency and estimated rates only from records with paired positive hours and pay."
+      ],
+      "value": [
+        "La dispersión compara volumen y dependencia, y la matriz anual revela señales recurrentes. Un control sincroniza campos, deslizadores y resultados para explorar el costo y la carga equivalente a tiempo completo bajo supuestos explícitos.",
+        "A scatterplot compares volume and dependency, while an annual matrix highlights recurring patterns. A custom control synchronizes fields, sliders and results to explore cost sensitivity and full-time-equivalent workload under explicit assumptions."
+      ],
+      "inquiry": [
+        "¿Dónde se repite la dependencia y cómo cambiaría el costo bajo otros supuestos?",
+        "Where does overtime dependency recur, and how sensitive is cost to different assumptions?"
+      ],
+      "img": "assets/workforce-overtime.png",
+      "url": "https://app.fabric.microsoft.com/view?r=eyJrIjoiYjgyNzRkODgtZWYyYS00ZWNkLWI0MjEtMzlhZjJlYWFlMTFkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9"
     },
     {
       "id": "retail-inventory",

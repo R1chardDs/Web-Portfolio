@@ -40,8 +40,8 @@
     />
     <script src="theme-init.js?v=visual-20261113"></script>
     <link rel="stylesheet" href="style.css?v=credentials-20261127" />
-    <script src="content.js?v=inventory-20261201" defer></script>
-    <script src="app.js?v=contact-domain-20261201" defer></script>
+    <script src="content.js?v=workforce-20261202" defer></script>
+    <script src="app.js?v=workforce-20261202" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -354,6 +354,7 @@
               <select id="project-topic" aria-controls="business-grid">
                 <option value="all" data-i18n="gallery.all">All topics</option>
                 <option value="strategy" data-i18n="gallery.strategy">Strategy</option>
+                <option value="hr" data-i18n="gallery.hr">Human resources</option>
                 <option value="finance" data-i18n="gallery.finance">Finance</option>
                 <option value="commercial" data-i18n="gallery.commercial">Commercial</option>
                 <option value="operations" data-i18n="gallery.operations">Operations &amp; customer experience</option>
@@ -375,20 +376,20 @@
               </select>
             </label>
             <button type="button" class="text-link" id="reset-project-filters" data-i18n="gallery.reset" hidden>Clear filters</button>
-            <p class="project-count" aria-live="polite"><span data-count>22</span> <span data-i18n="gallery.count">projects</span></p>
+            <p class="project-count" aria-live="polite"><span data-count>26</span> <span data-i18n="gallery.count">projects</span></p>
           </div>
           <p hidden id="no-project-matches" data-i18n="gallery.empty">No projects match those tags.</p>
           <div class="project-grid" id="business-grid">
             <!-- business cards start -->
             <article class="project-card" data-topics="strategy finance" data-collections="business">
-              <a class="project-image" href="assets/group-performance.webp" target="_blank" rel="noopener noreferrer" aria-label="Group Performance — View screenshot ↗"><img src="assets/group-performance.webp" alt="Group Performance" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
+              <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiZjlhMmFhOWQtOGFmOC00MTdjLTg3ZjctNzNjZWMwZGQ2YTU5IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Group Performance — Explore report ↗"><img src="assets/group-performance.webp" alt="Group Performance" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="group-performance" data-field="tag">Board of directors · Pillow &amp; Key</p>
                 <h3 data-project="group-performance" data-field="title">Group Performance</h3>
                 <p data-project="group-performance" data-field="desc">Pebble &amp; Pine earns 28% of revenue and 25% of profit. Which brand needs the board’s attention?</p>
                 <div class="topic-tags"><span data-i18n="gallery.strategy">Strategy</span> <span data-i18n="gallery.finance">Finance</span></div>
                 <div class="project-links">
-                  <a href="assets/group-performance.webp" target="_blank" rel="noopener noreferrer" data-i18n="gallery.preview">View screenshot ↗</a>
+                  <a href="https://app.fabric.microsoft.com/view?r=eyJrIjoiZjlhMmFhOWQtOGFmOC00MTdjLTg3ZjctNzNjZWMwZGQ2YTU5IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" data-i18n="project.open">Explore report ↗</a>
                   <button type="button" data-open-project="group-performance" data-i18n="project.details">About the project</button>
                 </div>
               </div>
@@ -583,6 +584,58 @@
                 <a class="community-link" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/week-3-world-champs-26---richard-ampie/4993293" target="_blank" rel="noopener noreferrer" data-i18n="project.community">View on Microsoft Community ↗</a>
               </div>
             </article>
+            <article class="project-card" data-topics="hr finance" data-collections="business">
+              <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiNjFhOGM4YTMtMjc1Ny00YmViLTkzNjItOGMwZDEyYjNjOTYxIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Payroll &amp; Compensation Intelligence — Explore report ↗"><img src="assets/nyc-payroll.png" alt="Payroll &amp; Compensation Intelligence" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
+              <div class="project-info">
+                <p class="eyebrow" data-project="nyc-payroll" data-field="tag">Workforce analytics · New York City</p>
+                <h3 data-project="nyc-payroll" data-field="title">Payroll &amp; Compensation Intelligence</h3>
+                <p data-project="nyc-payroll" data-field="desc">What drove New York City’s payroll growth? Recorded pay reached $35.68 billion in FY2024, up 14.7% year over year.</p>
+                <div class="topic-tags"><span data-i18n="gallery.hr">Human resources</span> <span data-i18n="gallery.finance">Finance</span></div>
+                <div class="project-links">
+                  <a href="https://app.fabric.microsoft.com/view?r=eyJrIjoiNjFhOGM4YTMtMjc1Ny00YmViLTkzNjItOGMwZDEyYjNjOTYxIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" data-i18n="project.open">Explore report ↗</a>
+                  <button type="button" data-open-project="nyc-payroll" data-i18n="project.details">About the project</button>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-topics="hr" data-collections="business">
+              <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiM2NiN2NkZDYtMWFlMS00NzhlLTkzNmYtOGZiYWU0MDljNmZmIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Talent Acquisition &amp; Recruitment Intelligence — Explore report ↗"><img src="assets/talent-acquisition.png" alt="Talent Acquisition &amp; Recruitment Intelligence" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
+              <div class="project-info">
+                <p class="eyebrow" data-project="talent-acquisition" data-field="tag">Talent analytics · Synthetic data</p>
+                <h3 data-project="talent-acquisition" data-field="title">Talent Acquisition &amp; Recruitment Intelligence</h3>
+                <p data-project="talent-acquisition" data-field="desc">From 2021 to 2025, 2,846 people submitted 4,999 applications. Explore demand per opening and the wait until the first scheduled interview.</p>
+                <div class="topic-tags"><span data-i18n="gallery.hr">Human resources</span></div>
+                <div class="project-links">
+                  <a href="https://app.fabric.microsoft.com/view?r=eyJrIjoiM2NiN2NkZDYtMWFlMS00NzhlLTkzNmYtOGZiYWU0MDljNmZmIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" data-i18n="project.open">Explore report ↗</a>
+                  <button type="button" data-open-project="talent-acquisition" data-i18n="project.details">About the project</button>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-topics="hr" data-collections="business">
+              <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiMjY2ZjNlZDAtZmI5NS00YTNhLWJlYTMtNjY4ZjlhZTE3YjJkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Talent Performance &amp; Development Monitor — Explore report ↗"><img src="assets/talent-development.png" alt="Talent Performance &amp; Development Monitor" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
+              <div class="project-info">
+                <p class="eyebrow" data-project="talent-development" data-field="tag">Talent analytics · Synthetic data</p>
+                <h3 data-project="talent-development" data-field="title">Talent Performance &amp; Development Monitor</h3>
+                <p data-project="talent-development" data-field="desc">Explore reviews, goals, training and recorded skills by department. The rating distribution puts each period’s average in context.</p>
+                <div class="topic-tags"><span data-i18n="gallery.hr">Human resources</span></div>
+                <div class="project-links">
+                  <a href="https://app.fabric.microsoft.com/view?r=eyJrIjoiMjY2ZjNlZDAtZmI5NS00YTNhLWJlYTMtNjY4ZjlhZTE3YjJkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" data-i18n="project.open">Explore report ↗</a>
+                  <button type="button" data-open-project="talent-development" data-i18n="project.details">About the project</button>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-topics="hr operations" data-collections="business">
+              <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiYjgyNzRkODgtZWYyYS00ZWNkLWI0MjEtMzlhZjJlYWFlMTFkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Workforce Capacity &amp; Overtime Monitor — Explore report ↗"><img src="assets/workforce-overtime.png" alt="Workforce Capacity &amp; Overtime Monitor" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
+              <div class="project-info">
+                <p class="eyebrow" data-project="workforce-overtime" data-field="tag">Workforce analytics · New York City</p>
+                <h3 data-project="workforce-overtime" data-field="title">Workforce Capacity &amp; Overtime Monitor</h3>
+                <p data-project="workforce-overtime" data-field="desc">Which agencies account for the most overtime, and which groups rely on it year after year? Explore workload alongside dependency and data coverage.</p>
+                <div class="topic-tags"><span data-i18n="gallery.hr">Human resources</span> <span data-i18n="gallery.operations">Operations &amp; customer experience</span></div>
+                <div class="project-links">
+                  <a href="https://app.fabric.microsoft.com/view?r=eyJrIjoiYjgyNzRkODgtZWYyYS00ZWNkLWI0MjEtMzlhZjJlYWFlMTFkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" data-i18n="project.open">Explore report ↗</a>
+                  <button type="button" data-open-project="workforce-overtime" data-i18n="project.details">About the project</button>
+                </div>
+              </div>
+            </article>
             <article class="project-card" data-topics="operations logistics" data-collections="business">
               <a class="project-image" href="https://app.powerbi.com/view?r=eyJrIjoiN2I1NGIxNWQtZDQ0YS00ODhmLWJmNmQtOWRhMzk5MzBjYmRkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Retail Inventory Intelligence — Explore report ↗"><img src="assets/retail-inventory.png" alt="Retail Inventory Intelligence" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
@@ -701,7 +754,7 @@
                 </div>
                 <ul class="lineage-branches">
                   <!-- lineage start -->
-                  <li><a href="assets/group-performance.webp" data-open-project="group-performance">
+                  <li><a href="https://app.fabric.microsoft.com/view?r=eyJrIjoiZjlhMmFhOWQtOGFmOC00MTdjLTg3ZjctNzNjZWMwZGQ2YTU5IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" data-open-project="group-performance">
                     <img src="assets/technology/report.svg" width="20" height="20" alt=""><span data-project="group-performance" data-field="title">Group Performance</span>
                   </a></li>
                   <li><a href="https://app.fabric.microsoft.com/view?r=eyJrIjoiOWRkMDY5MWYtYWQwNS00Mjk4LThjYzQtNDRiOWVjOGZmNjJlIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" data-open-project="pebble-pine">
@@ -2013,7 +2066,7 @@
               <p class="eyebrow" data-i18n="design.board">For executives</p>
               <h3 data-i18n="design.boardQuestion">Which brand needs attention?</h3>
               <p data-i18n="design.boardBody">I lead with the group margin and one sentence explaining the change. A chart compares each brand’s share of revenue and profit so the board can see where to focus the discussion.</p>
-              <a class="text-link" data-open-project="group-performance" href="assets/group-performance.webp" data-i18n="design.boardLink">Explore the board report</a>
+              <a class="text-link" data-open-project="group-performance" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiZjlhMmFhOWQtOGFmOC00MTdjLTg3ZjctNzNjZWMwZGQ2YTU5IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" data-i18n="design.boardLink">Explore the board report</a>
             </article>
             <article>
               <p class="eyebrow" data-i18n="design.ops">For analysts and operations</p>
