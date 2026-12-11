@@ -26,6 +26,11 @@ function buildInquiryMailto(subject, body) {
   };
   let inquiryContext = null;
 
+  function presentDialog(target) {
+    target.hidden = false;
+    target.showModal();
+  }
+
   function lockScroll() {
     if (document.body.classList.contains("modal-open")) return;
     lockedScrollY = window.scrollY;
@@ -196,7 +201,7 @@ function buildInquiryMailto(subject, body) {
       .setAttribute("aria-label", tr("project.close"));
     if (!dialog.open) {
       lockScroll();
-      dialog.showModal();
+      presentDialog(dialog);
     }
     const projectUrl = new URL(location.href);
     if (projectUrl.hash !== `#project-${id}`) {
@@ -366,7 +371,7 @@ function buildInquiryMailto(subject, body) {
       dialogTrigger = link;
       activeProject = null;
       lockScroll();
-      dialog.showModal();
+      presentDialog(dialog);
       dialog.scrollTop = 0;
     });
   });
@@ -377,6 +382,7 @@ function buildInquiryMailto(subject, body) {
     if (event.target === dialog) dialog.close();
   });
   dialog.addEventListener("close", () => {
+    if (!dialog.open) dialog.hidden = true;
     const closedId = activeProject;
     activeProject = null;
     if (closedId && !pendingScrollTarget && location.hash === `#project-${closedId}`) {
@@ -462,7 +468,7 @@ function buildInquiryMailto(subject, body) {
       populateGallery();
       applyModalFilters();
       lockScroll();
-      galleryDialog.showModal();
+      presentDialog(galleryDialog);
     } else applyModalFilters();
     writeGalleryUrl();
   }
@@ -510,6 +516,7 @@ function buildInquiryMailto(subject, body) {
     if (event.target === galleryDialog) galleryDialog.close();
   });
   galleryDialog.addEventListener("close", () => {
+    if (!galleryDialog.open) galleryDialog.hidden = true;
     galleryGrid.replaceChildren();
     const url = new URL(location.href);
     url.searchParams.delete("topic");
