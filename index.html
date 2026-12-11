@@ -39,15 +39,16 @@
       rel="stylesheet"
     />
     <script src="theme-init.js?v=visual-20261113"></script>
-    <link rel="stylesheet" href="style.css?v=credentials-20261127" />
-    <script src="content.js?v=workforce-20261202" defer></script>
-    <script src="app.js?v=workforce-20261202" defer></script>
+    <link rel="stylesheet" href="style.css?v=services-20261202" />
+    <script src="content.js?v=services-20261202" defer></script>
+    <script src="app.js?v=services-20261202" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Richard Ampié Chamorro",
         "url": "https://richardampie.com/",
+        "email": "richard@richardampie.com",
         "jobTitle": "Business Intelligence & Data Development Supervisor",
         "knowsAbout": [
           "Power BI",
@@ -124,6 +125,32 @@
           <a data-i18n="nav.about" href="#about">Profile</a>
         </nav>
         <div class="header-actions">
+          <a
+            class="header-cv"
+            href="assets/Richard-Ampie-CV-EN.pdf"
+            download
+            hreflang="en"
+            lang="en"
+            data-i18n-label="cv.download"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="15"
+              height="15"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 4v9" />
+              <path d="m8 10 4 4 4-4" />
+              <path d="M5 19h14" />
+            </svg>
+            <span class="header-cv-long" data-i18n="cv.download">Download CV</span>
+            <span class="header-cv-short" aria-hidden="true">CV</span>
+          </a>
           <div
             class="language-switch"
             role="group"
@@ -821,6 +848,7 @@
             <h2 data-i18n="services.title">What does your data platform need today?</h2>
             <p data-i18n="services.body">We start with the decision your team needs to make and agree on how to measure the improvement.</p>
           </div>
+          <p class="services-note" data-i18n="services.start">Everything starts with a free 30-minute call. Then I send a proposal with scope and timeline.</p>
           <div class="offer-grid">
             <article class="offer-card" id="bi-diagnostic">
               <div class="offer-icon" aria-hidden="true">
@@ -851,6 +879,7 @@
               </div>
               <h3 data-service="1" data-field="headline">Data engineering in Fabric</h3>
               <p data-service="1" data-field="summary">I migrate your data warehouse and automate loads with incremental pipelines. Before cutover, I reconcile the figures with your team so you can keep relying on your reports.</p>
+              <p class="service-record" data-i18n="services.engineeringRecord">Data ingestion reduced from 3 hours to 1 hour.</p>
               <div class="offer-actions">
                 <a class="offer-inquiry" href="#contact-draft" data-inquiry="fabric-data-engineering" data-i18n="services.cta">Discuss this service</a>
                 <a class="offer-details-link" href="#scope-fabric-data-engineering" data-open-service data-i18n="services.details">View details</a>
@@ -868,7 +897,7 @@
               </div>
               <h3 data-service="2" data-field="headline">Monthly BI support</h3>
               <p data-service="2" data-field="summary">I work with your team each month to resolve issues and improve the platform. We agree on priorities, and you receive tested changes with operating notes.</p>
-              <p class="service-record" data-i18n="services.supportRecord">I’ve migrated more than 100 reports to Power BI. That experience guides what I test with users before each release.</p>
+              <p class="service-record" data-i18n="services.supportRecord">I move BI changes to production with version control and Dev/Test/Prod deployment.</p>
               <div class="offer-actions">
                 <a class="offer-inquiry" href="#contact-draft" data-inquiry="monthly-data-support" data-i18n="services.cta">Discuss this service</a>
                 <a class="offer-details-link" href="#scope-monthly-data-support" data-open-service data-i18n="services.details">View details</a>
@@ -877,7 +906,7 @@
           </div>
           <section id="scope-bi-diagnostic" class="service-scope">
             <div class="dialog-body offer-scope-body">
-              <h2 data-service="0" data-field="title">BI reliability and performance audit</h2>
+              <h2 data-service="0" data-field="title">BI performance audit</h2>
               <p data-service="0" data-field="intro">If two reports disagree on margin or a refresh misses the close, I trace one number from the report to its source to find the cause.</p>
               <h3 data-i18n="services.deliver">What you receive</h3>
               <ul>
@@ -887,6 +916,24 @@
               </ul>
               <p class="offer-tools">Microsoft Fabric · SQL · DAX · Power BI</p>
               <p class="service-record" data-i18n="services.auditRecord">I’ve audited more than 50 reports across companies and helped their teams identify and fix performance issues.</p>
+              <dl class="offer-fit">
+                <div>
+                  <dt data-i18n="services.for">Who it's for</dt>
+                  <dd data-i18n="services.auditFor">finance, operations or IT teams whose reports disagree, refresh late or use too much capacity.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="services.timeline">Typical timeline</dt>
+                  <dd data-i18n="services.auditTimeline">2-4 weeks.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="services.starts">How it starts</dt>
+                  <dd data-i18n="services.auditStarts">a 30-minute discovery call and read-only access to reports and sources.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="services.needs">What I need from you</dt>
+                  <dd data-i18n="services.auditNeeds">one key report or disputed figure, read access, and a contact who knows the process.</dd>
+                </div>
+              </dl>
               <h3 data-i18n="services.examples">Related cases</h3>
               <div class="service-evidence">
                 <a class="text-link" href="#case-fabric-capacity" data-service="0" data-field="proof" data-item="0">Professional case · Tuning Fabric capacity</a>
@@ -896,7 +943,7 @@
           </section>
           <section id="scope-fabric-data-engineering" class="service-scope">
             <div class="dialog-body offer-scope-body">
-              <h2 data-service="1" data-field="title">Data engineering and warehouse migration to Fabric</h2>
+              <h2 data-service="1" data-field="title">Data engineering in Fabric</h2>
               <p data-service="1" data-field="intro">If the close depends on someone combining files by hand, I can automate that workflow. When the warehouse also needs to move to Fabric, I migrate loads in stages and reconcile totals with finance before switching the reports to the new source.</p>
               <h3 data-i18n="services.deliver">What you receive</h3>
               <ul>
@@ -905,6 +952,25 @@
                 <li data-service="1" data-field="items" data-item="2">Reconciled tables and a shared semantic model for automating reports or migrating them from Tableau and Excel to Power BI.</li>
               </ul>
               <p class="offer-tools">SSIS · SQL Server · Microsoft Fabric · PySpark · Power BI</p>
+              <p class="service-record" data-i18n="services.engineeringRecord">Data ingestion reduced from 3 hours to 1 hour.</p>
+              <dl class="offer-fit">
+                <div>
+                  <dt data-i18n="services.for">Who it's for</dt>
+                  <dd data-i18n="services.fabricFor">teams that close on hand-merged files, or that need to move their warehouse to Fabric without interrupting reports.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="services.timeline">Typical timeline</dt>
+                  <dd data-i18n="services.fabricTimeline">4-12 weeks depending on the number of loads and sources, delivered in stages.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="services.starts">How it starts</dt>
+                  <dd data-i18n="services.fabricStarts">a discovery call and a review of the source and load inventory, which sets the scope.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="services.needs">What I need from you</dt>
+                  <dd data-i18n="services.fabricNeeds">environment access (dev first), a list of critical sources and reports, and a finance contact to reconcile totals.</dd>
+                </div>
+              </dl>
               <h3 data-i18n="services.examples">Related cases</h3>
               <div class="service-evidence">
                 <a class="text-link" href="#case-dwh-migration" data-service="1" data-field="proof" data-item="0">SSIS to Fabric migration · Ingestion from 3 hours to 1</a>
@@ -916,7 +982,7 @@
           </section>
           <section id="scope-monthly-data-support" class="service-scope">
             <div class="dialog-body offer-scope-body">
-              <h2 data-service="2" data-field="title">Monthly BI and data engineering support</h2>
+              <h2 data-service="2" data-field="title">Monthly BI support</h2>
               <p data-service="2" data-field="intro">Once the platform is in production, I work with your team on failing loads, changes awaiting release and processes that still need manual intervention.</p>
               <h3 data-i18n="services.deliver">What you receive</h3>
               <ul>
@@ -925,7 +991,25 @@
                 <li data-service="2" data-field="items" data-item="2">Tested releases, documented automations and a handover your team can operate.</li>
               </ul>
               <p class="offer-tools">Microsoft Fabric · Azure DevOps · Python · Power Automate</p>
-              <p class="service-record" data-i18n="services.supportRecord">I’ve migrated more than 100 reports to Power BI. That experience guides what I test with users before each release.</p>
+              <p class="service-record" data-i18n="services.supportRecord">I move BI changes to production with version control and Dev/Test/Prod deployment.</p>
+              <dl class="offer-fit">
+                <div>
+                  <dt data-i18n="services.for">Who it's for</dt>
+                  <dd data-i18n="services.supportFor">teams whose platform is already in production but who lack internal capacity for failures, changes and pending automations.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="services.timeline">Typical timeline</dt>
+                  <dd data-i18n="services.supportTimeline">renewable monthly engagement; suggested first 3-month cycle.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="services.starts">How it starts</dt>
+                  <dd data-i18n="services.supportStarts">a discovery call and a first-week platform review to build the initial backlog.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="services.needs">What I need from you</dt>
+                  <dd data-i18n="services.supportNeeds">access to the workspace and Azure DevOps or equivalent, a person who sets priorities each month, and a channel for failure alerts.</dd>
+                </div>
+              </dl>
               <h3 data-i18n="services.examples">Related cases</h3>
               <div class="service-evidence">
                 <a class="text-link" href="#case-bi-governance" data-service="2" data-field="proof" data-item="0">Professional case · How changes moved from development to production</a>
@@ -2168,6 +2252,7 @@
               4 Microsoft certifications earned · 2 in preparation
             </p>
           </div>
+          <p class="education" data-i18n="about.education">Bachelor's degree in Public Accounting and Finance, UNMRMA, 2025</p>
           <div class="cert-grid">
             <article class="cert">
               <div class="cert-top">
