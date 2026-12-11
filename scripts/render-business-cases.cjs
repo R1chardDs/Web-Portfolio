@@ -25,7 +25,7 @@ function renderCard(project) {
   const collections = [category, community && "community", category !== "business" && project.collection === "pillow-key" && "business", !community && category === "explore" && "labs"].filter(Boolean);
   const topicTags = topics.map(topic => `<span ${text("gallery." + topic)}</span>`).join(" ");
   const communityLink = community ? `<a class="community-link" href="${escape(community)}" target="_blank" rel="noopener noreferrer" ${text("project.community")}</a>` : "";
-  return `            <article class="project-card" data-topics="${escape(topics.join(" "))}" data-collections="${escape(collections.join(" "))}">
+  return `            <article class="project-card" id="project-${escape(id)}" data-topics="${escape(topics.join(" "))}" data-collections="${escape(collections.join(" "))}">
               ${media}
               <div class="project-info">
                 <p class="eyebrow" ${field("tag")}</p>

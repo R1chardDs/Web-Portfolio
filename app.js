@@ -11,6 +11,9 @@ function buildInquiryMailto(subject, body) {
   let activeProject = null;
   let dialogTrigger = null;
   const dialog = document.querySelector("#project-dialog");
+  const galleryDialog = document.querySelector("#gallery-dialog");
+  let lockedScrollY = 0;
+  let pendingScrollTarget = null;
   const nav = document.querySelector("#main-nav");
   const menu = document.querySelector(".menu-toggle");
   const themeToggle = document.querySelector("#theme-toggle");
@@ -22,6 +25,45 @@ function buildInquiryMailto(subject, body) {
     body: ui.en["contact.prompt"],
   };
   let inquiryContext = null;
+
+  function lockScroll() {
+    if (document.body.classList.contains("modal-open")) return;
+    lockedScrollY = window.scrollY;
+    const gap = window.innerWidth - document.documentElement.clientWidth;
+    document.body.style.top = `-${lockedScrollY}px`;
+    document.body.style.paddingRight = gap > 0 ? `${gap}px` : "";
+    document.body.classList.add("modal-open");
+  }
+
+  function scrollWithoutSmooth(action) {
+    const root = document.documentElement;
+    const previous = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    action();
+    root.style.scrollBehavior = previous;
+  }
+
+  function unlockScrollIfIdle() {
+    if (dialog.open || galleryDialog.open) return;
+    if (!document.body.classList.contains("modal-open")) return;
+    const y = lockedScrollY;
+    const target = pendingScrollTarget;
+    pendingScrollTarget = null;
+    document.body.classList.remove("modal-open");
+    document.body.style.top = "";
+    document.body.style.paddingRight = "";
+    scrollWithoutSmooth(() => {
+      if (target?.isConnected) {
+        target.scrollIntoView();
+        if (target.id) {
+          const url = new URL(location.href);
+          url.hash = target.id;
+          replaceSharedUrl(url);
+        }
+      } else window.scrollTo(0, y);
+    });
+  }
+
   const localized = (value) =>
     Array.isArray(value) ? value[language === "es" ? 0 : 1] : value;
   const escape = (value) =>
@@ -152,8 +194,15 @@ function buildInquiryMailto(subject, body) {
     document
       .querySelector("#close-dialog")
       .setAttribute("aria-label", tr("project.close"));
-    if (!dialog.open) dialog.showModal();
-    document.body.classList.add("modal-open");
+    if (!dialog.open) {
+      lockScroll();
+      dialog.showModal();
+    }
+    const projectUrl = new URL(location.href);
+    if (projectUrl.hash !== `#project-${id}`) {
+      projectUrl.hash = `project-${id}`;
+      replaceSharedUrl(projectUrl);
+    }
   }
 
   function setLanguage(next, persist = true) {
@@ -253,6 +302,7 @@ function buildInquiryMailto(subject, body) {
     document.querySelector('a[href^="https://wa.me/"]').href =
       `https://wa.me/50576896537?text=${encodeURIComponent(greeting)}`;
     if (dialog.open && activeProject) showProject(activeProject);
+    refreshGalleryCopy();
     if (persist) {
       const url = new URL(location.href);
       url.searchParams.set("lang", language);
@@ -291,15 +341,16 @@ function buildInquiryMailto(subject, body) {
   });
 
   document.querySelectorAll("[data-open-project]").forEach((trigger) => {
-    if (typeof dialog.showModal !== "function") return;
-    trigger.setAttribute("aria-haspopup", "dialog");
-    trigger.addEventListener("click", (event) => {
-      if (trigger.matches("a") && (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)) return;
-      event.preventDefault();
-      dialogTrigger = trigger;
-      showProject(trigger.dataset.openProject);
-      dialog.scrollTop = 0;
-    });
+    if (typeof dialog.showModal === "function") trigger.setAttribute("aria-haspopup", "dialog");
+  });
+  document.addEventListener("click", (event) => {
+    const trigger = event.target.closest("[data-open-project]");
+    if (!trigger || typeof dialog.showModal !== "function") return;
+    if (trigger.matches("a") && (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)) return;
+    event.preventDefault();
+    dialogTrigger = trigger;
+    showProject(trigger.dataset.openProject);
+    dialog.scrollTop = 0;
   });
   document.querySelectorAll("[data-open-service]").forEach((link) => {
     if (typeof dialog.showModal !== "function") return;
@@ -314,9 +365,9 @@ function buildInquiryMailto(subject, body) {
       document.querySelector("#close-dialog").setAttribute("aria-label", tr("services.close"));
       dialogTrigger = link;
       activeProject = null;
+      lockScroll();
       dialog.showModal();
       dialog.scrollTop = 0;
-      document.body.classList.add("modal-open");
     });
   });
   document
@@ -326,43 +377,69 @@ function buildInquiryMailto(subject, body) {
     if (event.target === dialog) dialog.close();
   });
   dialog.addEventListener("close", () => {
-    document.body.classList.remove("modal-open");
+    const closedId = activeProject;
     activeProject = null;
-    dialogTrigger?.focus();
+    if (closedId && !pendingScrollTarget && location.hash === `#project-${closedId}`) {
+      const url = new URL(location.href);
+      url.hash = galleryDialog.open ? "gallery" : "";
+      replaceSharedUrl(url);
+    }
+    unlockScrollIfIdle();
+    if (dialogTrigger?.isConnected) dialogTrigger.focus({ preventScroll: true });
   });
 
   const gallery = document.querySelector("#business-cases");
   const cards = [...gallery.querySelectorAll(".project-card")];
-  const topic = gallery.querySelector("#project-topic");
-  const collection = gallery.querySelector("#project-collection");
-  const resetFilters = gallery.querySelector("#reset-project-filters");
-  const expand = gallery.querySelector(".business-expand");
-  const count = gallery.querySelector("[data-count]");
+  const topic = document.querySelector("#project-topic");
+  const collection = document.querySelector("#project-collection");
+  const resetFilters = document.querySelector("#reset-project-filters");
+  const openGalleryButton = document.querySelector("#open-full-gallery");
+  const galleryGrid = document.querySelector("#gallery-grid");
+  const galleryEmpty = document.querySelector("#no-project-matches");
+  const count = galleryDialog.querySelector("[data-count]");
   const selectionSize = 6;
-  let expanded = false;
+  const shared = new URLSearchParams(location.search);
 
-  function updateGallery() {
-    const filtered = topic.value !== "all" || collection.value !== "all";
-    const matches = cards.filter(card =>
-      (topic.value === "all" || card.dataset.topics.split(" ").includes(topic.value)) &&
-      (collection.value === "all" || card.dataset.collections.split(" ").includes(collection.value))
-    );
-    const visible = filtered || expanded ? matches : matches.slice(0, selectionSize);
-    cards.forEach(card => { card.hidden = !visible.includes(card); });
-    count.textContent = visible.length === matches.length ? String(matches.length) : visible.length + " / " + matches.length;
+  function cardMatchesFilters(card) {
+    const topics = (card.dataset.topics || "").split(" ");
+    const collections = (card.dataset.collections || "").split(" ");
+    return (topic.value === "all" || topics.includes(topic.value)) &&
+      (collection.value === "all" || collections.includes(collection.value));
+  }
+
+  function showFeatured() {
+    cards.forEach((card, index) => {
+      card.hidden = index >= selectionSize;
+    });
+  }
+
+  function applyModalFilters() {
+    const modalCards = [...galleryGrid.querySelectorAll(".project-card")];
+    const matches = modalCards.filter(cardMatchesFilters);
+    modalCards.forEach((card) => {
+      card.hidden = !matches.includes(card);
+    });
+    count.textContent = String(matches.length);
     const label = count.nextElementSibling;
     label.dataset.i18n = matches.length === 1 ? "gallery.single" : "gallery.count";
     label.textContent = tr(label.dataset.i18n);
-    resetFilters.hidden = !filtered;
-    gallery.querySelector("#no-project-matches").hidden = matches.length > 0;
-    expand.hidden = filtered || matches.length <= selectionSize;
-    expand.setAttribute("aria-expanded", String(expanded));
-    expand.dataset.i18n = expanded ? "gallery.less" : "gallery.more";
-    expand.textContent = tr(expand.dataset.i18n);
+    resetFilters.hidden = topic.value === "all" && collection.value === "all";
+    galleryEmpty.hidden = matches.length > 0;
   }
 
-  function saveGalleryFilters() {
+  function refreshGalleryCopy() {
+    const total = cards.length;
+    const cue = tr(total === 1 ? "gallery.moreCueSingle" : "gallery.moreCue").replace("{n}", String(total));
+    const cueNode = document.querySelector("[data-gallery-cue]");
+    const badge = document.querySelector("[data-gallery-total]");
+    if (cueNode) cueNode.textContent = cue;
+    if (badge) badge.textContent = String(total);
+    if (galleryDialog.open) applyModalFilters();
+  }
+
+  function writeGalleryUrl() {
     const url = new URL(location.href);
+    if (!url.hash.startsWith("#project-")) url.hash = "gallery";
     for (const [key, select] of [["topic", topic], ["collection", collection]]) {
       if (select.value === "all") url.searchParams.delete(key);
       else url.searchParams.set(key, select.value);
@@ -370,31 +447,85 @@ function buildInquiryMailto(subject, body) {
     replaceSharedUrl(url);
   }
 
-  const shared = new URLSearchParams(location.search);
+  function populateGallery() {
+    galleryGrid.replaceChildren(...cards.map((card) => {
+      const clone = card.cloneNode(true);
+      clone.removeAttribute("id");
+      clone.hidden = false;
+      return clone;
+    }));
+  }
+
+  function openGallery() {
+    if (typeof galleryDialog.showModal !== "function") return;
+    if (!galleryDialog.open) {
+      populateGallery();
+      applyModalFilters();
+      lockScroll();
+      galleryDialog.showModal();
+    } else applyModalFilters();
+    writeGalleryUrl();
+  }
+
+  function projectIdFromHash(hash) {
+    const match = /^#project-([a-z0-9-]+)$/.exec(hash || "");
+    if (!match) return "";
+    return projects.some((project) => project.id === match[1]) ? match[1] : "";
+  }
+
+  function openLinkedProject(id) {
+    const index = cards.findIndex((card) => card.id === `project-${id}`);
+    if (index < 0) return;
+    const card = cards[index];
+    if (index >= selectionSize || galleryDialog.open) {
+      if (!cardMatchesFilters(card)) {
+        topic.value = "all";
+        collection.value = "all";
+      }
+      openGallery();
+      const clone = galleryDialog.querySelector(`[data-open-project="${CSS.escape(id)}"]`);
+      clone?.closest(".project-card")?.scrollIntoView({ block: "nearest" });
+      dialogTrigger = clone || card.querySelector("[data-open-project]");
+    } else dialogTrigger = card.querySelector("[data-open-project]");
+    showProject(id);
+    dialog.scrollTop = 0;
+  }
+
   for (const [key, select] of [["topic", topic], ["collection", collection]]) {
     const value = shared.get(key);
-    if ([...select.options].some(option => option.value === value)) select.value = value;
+    if ([...select.options].some((option) => option.value === value)) select.value = value;
   }
-  [topic, collection].forEach(select => select.addEventListener("change", () => {
-    expanded = false;
-    saveGalleryFilters();
-    updateGallery();
+  [topic, collection].forEach((select) => select.addEventListener("change", () => {
+    writeGalleryUrl();
+    applyModalFilters();
   }));
   resetFilters.addEventListener("click", () => {
     topic.value = collection.value = "all";
-    expanded = false;
-    saveGalleryFilters();
-    updateGallery();
+    writeGalleryUrl();
+    applyModalFilters();
     topic.focus();
   });
-  expand.addEventListener("click", () => {
-    expanded = !expanded;
-    updateGallery();
-    if (expanded) cards[selectionSize].querySelector("[href], [data-open-project]").focus();
-    else topic.focus();
+  document.querySelector("#close-gallery").addEventListener("click", () => galleryDialog.close());
+  galleryDialog.addEventListener("click", (event) => {
+    if (event.target === galleryDialog) galleryDialog.close();
   });
-  gallery.querySelector(".gallery-controls").hidden = false;
-  updateGallery();
+  galleryDialog.addEventListener("close", () => {
+    galleryGrid.replaceChildren();
+    const url = new URL(location.href);
+    url.searchParams.delete("topic");
+    url.searchParams.delete("collection");
+    if (url.hash === "#gallery") url.hash = "";
+    replaceSharedUrl(url);
+    unlockScrollIfIdle();
+  });
+  window.addEventListener("beforeprint", () => {
+    if (galleryDialog.open) galleryDialog.close();
+  });
+  if (typeof galleryDialog.showModal === "function") {
+    showFeatured();
+    openGalleryButton.hidden = false;
+    openGalleryButton.addEventListener("click", () => openGallery());
+  }
 
   document.querySelectorAll("[data-engineering-filter]").forEach((button) => {
     button.addEventListener("click", () => {
@@ -416,8 +547,42 @@ function buildInquiryMailto(subject, body) {
     target.open = true;
     return target;
   }
-  window.addEventListener("hashchange", () => revealCase(location.hash)?.scrollIntoView());
-  revealCase(location.hash)?.scrollIntoView();
+  function syncSharedHash() {
+    const linked = projectIdFromHash(location.hash);
+    if (linked) {
+      if (!dialog.open || activeProject !== linked) openLinkedProject(linked);
+      return;
+    }
+    if (location.hash === "#gallery") {
+      if (!galleryDialog.open) openGallery();
+      if (dialog.open && activeProject) {
+        dialogTrigger = null;
+        dialog.close();
+      }
+      return;
+    }
+    const target = revealCase(location.hash);
+    if (target) {
+      if (dialog.open && activeProject) {
+        dialogTrigger = null;
+        dialog.close();
+      }
+      if (galleryDialog.open) galleryDialog.close();
+      target.scrollIntoView();
+      return;
+    }
+    if (dialog.open && activeProject) {
+      dialogTrigger = null;
+      dialog.close();
+    }
+  }
+  window.addEventListener("hashchange", syncSharedHash);
+  if (projectIdFromHash(location.hash)) openLinkedProject(projectIdFromHash(location.hash));
+  else {
+    const caseTarget = revealCase(location.hash);
+    if (caseTarget) caseTarget.scrollIntoView();
+    else if (location.hash === "#gallery" || topic.value !== "all" || collection.value !== "all") openGallery();
+  }
   document.addEventListener("click", event => {
     const link = event.target.closest("a[href]");
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -425,9 +590,12 @@ function buildInquiryMailto(subject, body) {
     if (!key) {
       if (!event.defaultPrevented && link.hash && link.origin === location.origin && link.pathname === location.pathname) {
         const target = revealCase(link.hash);
-        if (target && dialog.open) {
+        if (target && (dialog.open || galleryDialog.open)) {
+          event.preventDefault();
+          pendingScrollTarget = target;
           dialogTrigger = null;
-          dialog.close();
+          if (galleryDialog.open) galleryDialog.close();
+          if (dialog.open) dialog.close();
           requestAnimationFrame(() => target.querySelector("summary").focus({ preventScroll: true }));
         }
       }
@@ -435,11 +603,13 @@ function buildInquiryMailto(subject, body) {
     }
     inquiryContext = inquiryOptions.find(option => option.id === key);
     if (!inquiryContext) return;
-    if (dialog.open) {
-      dialogTrigger = null;
-      dialog.close();
-    }
+    event.preventDefault();
+    pendingScrollTarget = document.querySelector("#contact-draft");
+    dialogTrigger = null;
+    if (galleryDialog.open) galleryDialog.close();
+    if (dialog.open) dialog.close();
     updateInquiryDraft();
+    if (!dialog.open && !galleryDialog.open) unlockScrollIfIdle();
     requestAnimationFrame(() => draftSubject.focus({ preventScroll: true }));
   });
   draftForm.addEventListener("input", () => {
@@ -471,6 +641,7 @@ function buildInquiryMailto(subject, body) {
     .filter((item) => item.section);
   let scrollFramePending = false;
   function updateReadingState() {
+    if (document.body.classList.contains("modal-open")) return;
     const available = document.documentElement.scrollHeight - innerHeight;
     const progress =
       available > 0 ? Math.min(1, Math.max(0, scrollY / available)) : 0;

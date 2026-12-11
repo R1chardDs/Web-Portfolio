@@ -40,8 +40,8 @@
     />
     <script src="theme-init.js?v=visual-20261113"></script>
     <link rel="stylesheet" href="style.css?v=services-20261202" />
-    <script src="content.js?v=services-20261202" defer></script>
-    <script src="app.js?v=services-20261202" defer></script>
+    <script src="content.js?v=gallery-20261211" defer></script>
+    <script src="app.js?v=gallery-20261211" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -374,41 +374,11 @@
           <p id="projects" class="eyebrow" data-i18n="gallery.eyebrow">Portfolio</p>
           <div class="section-heading">
             <h2 id="business-title" data-i18n="gallery.title">Explore projects by topic</h2>
-            <div><p data-i18n="gallery.body">Explore business cases, community reports and independent work. Use the tags to find a question your team is working on.</p></div>
+            <div><p data-i18n="gallery.body">Explore a selection of business cases, community reports and independent work. Open the full ecosystem to filter by topic or collection.</p></div>
           </div>
-          <div class="gallery-controls" hidden>
-            <label for="project-topic"><span data-i18n="gallery.topic">Topic</span>
-              <select id="project-topic" aria-controls="business-grid">
-                <option value="all" data-i18n="gallery.all">All topics</option>
-                <option value="strategy" data-i18n="gallery.strategy">Strategy</option>
-                <option value="hr" data-i18n="gallery.hr">Human resources</option>
-                <option value="finance" data-i18n="gallery.finance">Finance</option>
-                <option value="commercial" data-i18n="gallery.commercial">Commercial</option>
-                <option value="operations" data-i18n="gallery.operations">Operations &amp; customer experience</option>
-                <option value="logistics" data-i18n="gallery.logistics">Logistics</option>
-                <option value="service" data-i18n="gallery.service">Service desk</option>
-                <option value="engineering" data-i18n="gallery.engineering">Data engineering</option>
-                <option value="story" data-i18n="gallery.story">Data storytelling</option>
-                <option value="sports" data-i18n="gallery.sports">Sports</option>
-                <option value="environment" data-i18n="gallery.environment">Cities &amp; environment</option>
-              </select>
-            </label>
-            <label for="project-collection"><span data-i18n="gallery.collection">Collection</span>
-              <select id="project-collection" aria-controls="business-grid">
-                <option value="all" data-i18n="gallery.allCollections">All collections</option>
-                <option value="business" data-i18n="gallery.business">Business cases</option>
-                <option value="community" data-i18n="gallery.community">Microsoft Community</option>
-                <option value="champs" data-i18n="filter.champs">World Champs</option>
-                <option value="labs" data-i18n="gallery.labs">Labs</option>
-              </select>
-            </label>
-            <button type="button" class="text-link" id="reset-project-filters" data-i18n="gallery.reset" hidden>Clear filters</button>
-            <p class="project-count" aria-live="polite"><span data-count>26</span> <span data-i18n="gallery.count">projects</span></p>
-          </div>
-          <p hidden id="no-project-matches" data-i18n="gallery.empty">No projects match those tags.</p>
           <div class="project-grid" id="business-grid">
             <!-- business cards start -->
-            <article class="project-card" data-topics="strategy finance" data-collections="business">
+            <article class="project-card" id="project-group-performance" data-topics="strategy finance" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiZjlhMmFhOWQtOGFmOC00MTdjLTg3ZjctNzNjZWMwZGQ2YTU5IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Group Performance — Explore report ↗"><img src="assets/group-performance.webp" alt="Group Performance" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="group-performance" data-field="tag">Board of directors · Pillow &amp; Key</p>
@@ -421,7 +391,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="finance strategy" data-collections="champs community business">
+            <article class="project-card" id="project-pebble-pine" data-topics="finance strategy" data-collections="champs community business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiOWRkMDY5MWYtYWQwNS00Mjk4LThjYzQtNDRiOWVjOGZmNjJlIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Pebble &amp; Pine · Investment strategy — Explore report ↗"><img src="assets/project-pebble-pine.webp" alt="Pebble &amp; Pine · Investment strategy" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="pebble-pine" data-field="tag">WORLD CHAMPS ATL 2027 · ROUND 1</p>
@@ -435,7 +405,7 @@
                 <a class="community-link" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/pebble--pine---strengthen-what-we-already-have/5429507" target="_blank" rel="noopener noreferrer" data-i18n="project.community">View on Microsoft Community ↗</a>
               </div>
             </article>
-            <article class="project-card" data-topics="commercial" data-collections="business">
+            <article class="project-card" id="project-commercial-revenue" data-topics="commercial" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiYzM4YWM4NWUtNmY2ZC00MjEyLWIxOWMtOTBkOWEyZWVkMDdiIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Commercial &amp; Revenue — Explore report ↗"><img src="assets/commercial-revenue.webp" alt="Commercial &amp; Revenue" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="commercial-revenue" data-field="tag">Revenue management · Pillow &amp; Key</p>
@@ -448,7 +418,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="story" data-collections="champs community">
+            <article class="project-card" id="project-movies" data-topics="story" data-collections="champs community">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiZWEzM2E0NDEtZGY5NC00YzdmLWE2MWEtMWFlNGI3OWVhZDNlIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="What Makes a Movie Successful? — Explore report ↗"><img src="assets/project-movies.webp" alt="What Makes a Movie Successful?" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="movies" data-field="tag">WORLD CHAMPS BCN 2026 · ROUND 3</p>
@@ -462,7 +432,7 @@
                 <a class="community-link" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/richard-ampie---world-champs-bcn-26---round-3/5355053" target="_blank" rel="noopener noreferrer" data-i18n="project.community">View on Microsoft Community ↗</a>
               </div>
             </article>
-            <article class="project-card" data-topics="operations" data-collections="business">
+            <article class="project-card" id="project-guest-experience" data-topics="operations" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiZTgwNjcwZTctYTkxOC00NDA2LTg0ZDItY2UzOWZiYTAxM2ZiIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Guest Experience — Explore report ↗"><img src="assets/guest-experience.webp" alt="Guest Experience" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="guest-experience" data-field="tag">Hotel operations · Pillow &amp; Key</p>
@@ -475,7 +445,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="sports engineering" data-collections="explore labs">
+            <article class="project-card" id="project-f1" data-topics="sports engineering" data-collections="explore labs">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiYzY1Y2Y1YWQtNDM5NC00Y2RhLWFjZmItNmQ0NTQ0MDhkMWYxIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="F1 Analytics — Explore report ↗"><img src="assets/Portfolio_PbiDemo_F1.png" alt="F1 Analytics" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="f1" data-field="tag">LAB · SPORTS ANALYTICS</p>
@@ -488,7 +458,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="finance strategy" data-collections="business">
+            <article class="project-card" id="project-capital-allocation" data-topics="finance strategy" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiNTdjYmRlMGMtZWQ5YS00ZGUwLWE5YTgtNzMzN2VmNzYzZTk2IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Capital Allocation — Explore report ↗"><img src="assets/capital-allocation.webp" alt="Capital Allocation" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="capital-allocation" data-field="tag">Investment committee · Pillow &amp; Key</p>
@@ -501,7 +471,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="commercial finance" data-collections="champs community">
+            <article class="project-card" id="project-finance" data-topics="commercial finance" data-collections="champs community">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiYmJiM2EyZmMtNjI2ZC00MzJiLThjODktNGE2OGZmMWEwMWMyIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="PitchSide Pro · Financial analysis — Explore report ↗"><img src="assets/Portfolio_PbiDemo_WC2026S2R1.png" alt="PitchSide Pro · Financial analysis" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="finance" data-field="tag">WORLD CHAMPS BCN 2026 · ROUND 1</p>
@@ -515,7 +485,7 @@
                 <a class="community-link" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/week-1---world-champs-bcn-2026-richard-ampie/5241525" target="_blank" rel="noopener noreferrer" data-i18n="project.community">View on Microsoft Community ↗</a>
               </div>
             </article>
-            <article class="project-card" data-topics="strategy operations" data-collections="business">
+            <article class="project-card" id="project-brand-performance" data-topics="strategy operations" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiYzk1OWE4ZmItMTNjMy00NWMxLWJmNmMtMGI4YzgyYTk4NDk4IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Pebble &amp; Pine Brand Performance — Explore report ↗"><img src="assets/brand-performance.webp" alt="Pebble &amp; Pine Brand Performance" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="brand-performance" data-field="tag">Brand management · Pebble &amp; Pine</p>
@@ -528,7 +498,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="environment story" data-collections="champs community">
+            <article class="project-card" id="project-world1" data-topics="environment story" data-collections="champs community">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiOTU5MTc2ZmUtMjE3YS00ZWQ1LWFjYzktYWIyNGIwNjQ4ZTY2IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Briarport · Urban livability — Explore report ↗"><img src="assets/Portfolio_PbiDemo_WC2026R1.png" alt="Briarport · Urban livability" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="world1" data-field="tag">WORLD CHAMPS ATL 2026 · ROUND 1</p>
@@ -542,7 +512,7 @@
                 <a class="community-link" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/week-1---world-champs-2026-richard-ampie/4921469" target="_blank" rel="noopener noreferrer" data-i18n="project.community">View on Microsoft Community ↗</a>
               </div>
             </article>
-            <article class="project-card" data-topics="finance" data-collections="business">
+            <article class="project-card" id="project-finance-cost" data-topics="finance" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiM2E3NGMyOWQtZGUxNS00NGExLThhY2ItY2NiODI1NzgxOTNlIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Finance &amp; Cost — Explore report ↗"><img src="assets/finance-cost.webp" alt="Finance &amp; Cost" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="finance-cost" data-field="tag">FP&amp;A · Pillow &amp; Key</p>
@@ -555,7 +525,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="story" data-collections="champs community">
+            <article class="project-card" id="project-lego" data-topics="story" data-collections="champs community">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiYmMxY2Y0NDAtZDhkNy00Y2Y1LWIyOGItOTU1MjY3NGVjMWJlIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Interactive LEGO museum — Explore report ↗"><img src="assets/Portfolio_PbiDemo_WC2026S2R2.png" alt="Interactive LEGO museum" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="lego" data-field="tag">WORLD CHAMPS BCN 2026 · ROUND 2</p>
@@ -569,7 +539,7 @@
                 <a class="community-link" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/lego-data-museum---world-champs-bcn-26---round-2---richard-ampie/5307161" target="_blank" rel="noopener noreferrer" data-i18n="project.community">View on Microsoft Community ↗</a>
               </div>
             </article>
-            <article class="project-card" data-topics="story" data-collections="explore community">
+            <article class="project-card" id="project-fears" data-topics="story" data-collections="explore community">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiOGEwMjUzNWItNzM1OC00YmE4LWE3ZDUtNTQyMWIxNzI0YTc1IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="The life we fear never living — Explore report ↗"><img src="assets/project-fears.png" alt="The life we fear never living" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="fears" data-field="tag">HALLOWEEN CONTEST · DATA STORY</p>
@@ -583,7 +553,7 @@
                 <a class="community-link" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/the-life-we-fear-never-living/5376385" target="_blank" rel="noopener noreferrer" data-i18n="project.community">View on Microsoft Community ↗</a>
               </div>
             </article>
-            <article class="project-card" data-topics="environment" data-collections="champs community">
+            <article class="project-card" id="project-world2" data-topics="environment" data-collections="champs community">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiNDQ0YWQyN2UtZjI0Zi00Mzk0LTkxMGMtM2YyODk4NDEzMjVhIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Global Climate Signals — Explore report ↗"><img src="assets/Portfolio_PbiDemo_WC2026R2.png" alt="Global Climate Signals" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="world2" data-field="tag">WORLD CHAMPS ATL 2026 · ROUND 2</p>
@@ -597,7 +567,7 @@
                 <a class="community-link" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/week-2---world-champs-2026-richard-ampie/4927764" target="_blank" rel="noopener noreferrer" data-i18n="project.community">View on Microsoft Community ↗</a>
               </div>
             </article>
-            <article class="project-card" data-topics="sports story" data-collections="champs community">
+            <article class="project-card" id="project-world3" data-topics="sports story" data-collections="champs community">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiNjIzYzBiNTAtMjZjMi00NGIzLTlmM2UtYjg3NzBkOGEyNjdmIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="The Olympic Games by the Numbers — Explore report ↗"><img src="assets/Portfolio_PbiDemo_WC2026R3.png" alt="The Olympic Games by the Numbers" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="world3" data-field="tag">WORLD CHAMPS ATL 2026 · ROUND 3</p>
@@ -611,7 +581,7 @@
                 <a class="community-link" href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/week-3-world-champs-26---richard-ampie/4993293" target="_blank" rel="noopener noreferrer" data-i18n="project.community">View on Microsoft Community ↗</a>
               </div>
             </article>
-            <article class="project-card" data-topics="hr finance" data-collections="business">
+            <article class="project-card" id="project-nyc-payroll" data-topics="hr finance" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiNjFhOGM4YTMtMjc1Ny00YmViLTkzNjItOGMwZDEyYjNjOTYxIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Payroll &amp; Compensation Intelligence — Explore report ↗"><img src="assets/nyc-payroll.png" alt="Payroll &amp; Compensation Intelligence" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="nyc-payroll" data-field="tag">Workforce analytics · New York City</p>
@@ -624,7 +594,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="hr" data-collections="business">
+            <article class="project-card" id="project-talent-acquisition" data-topics="hr" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiM2NiN2NkZDYtMWFlMS00NzhlLTkzNmYtOGZiYWU0MDljNmZmIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Talent Acquisition &amp; Recruitment Intelligence — Explore report ↗"><img src="assets/talent-acquisition.png" alt="Talent Acquisition &amp; Recruitment Intelligence" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="talent-acquisition" data-field="tag">Talent analytics · Synthetic data</p>
@@ -637,7 +607,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="hr" data-collections="business">
+            <article class="project-card" id="project-talent-development" data-topics="hr" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiMjY2ZjNlZDAtZmI5NS00YTNhLWJlYTMtNjY4ZjlhZTE3YjJkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Talent Performance &amp; Development Monitor — Explore report ↗"><img src="assets/talent-development.png" alt="Talent Performance &amp; Development Monitor" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="talent-development" data-field="tag">Talent analytics · Synthetic data</p>
@@ -650,7 +620,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="hr operations" data-collections="business">
+            <article class="project-card" id="project-workforce-overtime" data-topics="hr operations" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiYjgyNzRkODgtZWYyYS00ZWNkLWI0MjEtMzlhZjJlYWFlMTFkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Workforce Capacity &amp; Overtime Monitor — Explore report ↗"><img src="assets/workforce-overtime.png" alt="Workforce Capacity &amp; Overtime Monitor" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="workforce-overtime" data-field="tag">Workforce analytics · New York City</p>
@@ -663,7 +633,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="operations logistics" data-collections="business">
+            <article class="project-card" id="project-retail-inventory" data-topics="operations logistics" data-collections="business">
               <a class="project-image" href="https://app.powerbi.com/view?r=eyJrIjoiN2I1NGIxNWQtZDQ0YS00ODhmLWJmNmQtOWRhMzk5MzBjYmRkIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Retail Inventory Intelligence — Explore report ↗"><img src="assets/retail-inventory.png" alt="Retail Inventory Intelligence" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="retail-inventory" data-field="tag">Retail · Operational dashboard</p>
@@ -676,7 +646,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="operations logistics" data-collections="business">
+            <article class="project-card" id="project-retail-inventory-editorial" data-topics="operations logistics" data-collections="business">
               <a class="project-image" href="https://app.powerbi.com/view?r=eyJrIjoiMzRiMDMyOGQtNzE1ZC00YWU1LTg2ODQtY2RmMDhiNzQ3YjIzIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Retail Inventory Intelligence Editorial — Explore report ↗"><img src="assets/retail-inventory-editorial.png" alt="Retail Inventory Intelligence Editorial" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="retail-inventory-editorial" data-field="tag">Retail · Visual storytelling</p>
@@ -689,7 +659,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="finance operations logistics" data-collections="business">
+            <article class="project-card" id="project-inside-the-warehouse" data-topics="finance operations logistics" data-collections="business">
               <a class="project-image" href="https://app.powerbi.com/view?r=eyJrIjoiYTM0MDM2NmItMjY0ZS00ZWI1LTk0MzgtMTI2YmZkMTk2MGMwIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Inside the Warehouse | Wide World Importers — Explore report ↗"><img src="assets/inside-the-warehouse.png" alt="Inside the Warehouse | Wide World Importers" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="inside-the-warehouse" data-field="tag">Warehouse · Working capital</p>
@@ -702,7 +672,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="operations logistics" data-collections="business">
+            <article class="project-card" id="project-the-batch-trail" data-topics="operations logistics" data-collections="business">
               <a class="project-image" href="https://app.powerbi.com/view?r=eyJrIjoiNmQ1Y2UwYjAtYzY3YS00ZjM3LWIzZDYtYTAyMzRmNGYxNTgyIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="The Batch Trail | Pharmacy Inventory and Batch Traceability — Explore report ↗"><img src="assets/the-batch-trail.png" alt="The Batch Trail | Pharmacy Inventory and Batch Traceability" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="the-batch-trail" data-field="tag">Pharmacy · Batch traceability</p>
@@ -715,7 +685,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="logistics operations" data-collections="business">
+            <article class="project-card" id="project-logistics-delivery" data-topics="logistics operations" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiMjgwNzg3YWEtMTE4Mi00ZDFhLTg4ODEtNjY1YWQ5OTI3MGNhIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Olist Logistics and Delivery Performance — Explore report ↗"><img src="assets/olist-dashboard.png" alt="Olist Logistics and Delivery Performance" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="logistics-delivery" data-field="tag">Olist · Operational dashboard</p>
@@ -728,7 +698,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="logistics operations" data-collections="business">
+            <article class="project-card" id="project-olist-field-report" data-topics="logistics operations" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiOWJlZTlhZjktZmVlMS00ZDk3LTlhOWEtNDEyZDljMWU3ZWM1IiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Olist Delivery Field Report — Explore report ↗"><img src="assets/olist-field-report.png" alt="Olist Delivery Field Report" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="olist-field-report" data-field="tag">Olist · Visual storytelling</p>
@@ -741,7 +711,7 @@
                 </div>
               </div>
             </article>
-            <article class="project-card" data-topics="service operations" data-collections="business">
+            <article class="project-card" id="project-service-desk" data-topics="service operations" data-collections="business">
               <a class="project-image" href="https://app.fabric.microsoft.com/view?r=eyJrIjoiYTNhMDc4NWQtOTRhYS00ZTM0LWFhOTgtNzgzYzM0ZmU1YjIzIiwidCI6IjE5Y2VmZmU2LWEzNWUtNGY2Mi1hZDU5LTZkMGQwYTFiNGE3ZCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" aria-label="Service Desk Performance &amp; Operational Efficiency — Explore report ↗"><img src="assets/service-desk-performance.png" alt="Service Desk Performance &amp; Operational Efficiency" loading="lazy" width="1280" height="720" /><span class="project-arrow" aria-hidden="true">↗</span></a>
               <div class="project-info">
                 <p class="eyebrow" data-project="service-desk" data-field="tag">IT operations · Service desk</p>
@@ -756,7 +726,22 @@
             </article>
             <!-- business cards end -->
           </div>
-          <button hidden type="button" class="button business-expand" aria-controls="business-grid" aria-expanded="false" data-i18n="gallery.more">Show all projects</button>
+          <button hidden type="button" class="gallery-more" id="open-full-gallery" aria-haspopup="dialog" aria-controls="gallery-dialog">
+            <span class="gallery-more-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="40" height="40" focusable="false">
+                <rect x="5" y="8" width="24" height="17" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.75"></rect>
+                <rect x="12" y="16" width="24" height="17" rx="2.5" fill="var(--surface)" stroke="currentColor" stroke-width="1.75"></rect>
+                <path d="M17 24.5h14M17 29h8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"></path>
+                <circle cx="36.5" cy="13" r="6.5" fill="currentColor"></circle>
+                <path d="M36.5 10.2v5.6M33.7 13h5.6" stroke="var(--surface)" stroke-width="1.7" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <span class="gallery-more-copy">
+              <strong data-i18n="gallery.more">See more</strong>
+              <small data-gallery-cue>26 reports to explore</small>
+            </span>
+            <span class="gallery-more-badge" aria-hidden="true" data-gallery-total>26</span>
+          </button>
           <section id="semantic-lineage" class="practice-note" aria-labelledby="practice-title">
             <div class="practice-copy">
               <p class="eyebrow" data-i18n="practice.label">Field notes · Semantic models</p>
@@ -2521,6 +2506,49 @@ Approximate timeline:</textarea
         >
       </div>
     </footer>
+    <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-dialog-title">
+      <div class="gallery-dialog-bar">
+        <div class="gallery-dialog-intro">
+          <p class="eyebrow" data-i18n="gallery.dialogEyebrow">Report ecosystem</p>
+          <h2 id="gallery-dialog-title" data-i18n="gallery.dialogTitle">All reports</h2>
+          <p data-i18n="gallery.dialogBody">Filter by topic or collection. The list grows with the portfolio.</p>
+        </div>
+        <button type="button" class="close-dialog gallery-dialog-close" id="close-gallery" data-i18n-label="gallery.close" aria-label="Close gallery">×</button>
+      </div>
+      <div class="gallery-controls">
+        <label for="project-topic"><span data-i18n="gallery.topic">Topic</span>
+          <select id="project-topic" aria-controls="gallery-grid">
+            <option value="all" data-i18n="gallery.all">All topics</option>
+            <option value="strategy" data-i18n="gallery.strategy">Strategy</option>
+            <option value="hr" data-i18n="gallery.hr">Human resources</option>
+            <option value="finance" data-i18n="gallery.finance">Finance</option>
+            <option value="commercial" data-i18n="gallery.commercial">Commercial</option>
+            <option value="operations" data-i18n="gallery.operations">Operations &amp; customer experience</option>
+            <option value="logistics" data-i18n="gallery.logistics">Logistics</option>
+            <option value="service" data-i18n="gallery.service">Service desk</option>
+            <option value="engineering" data-i18n="gallery.engineering">Data engineering</option>
+            <option value="story" data-i18n="gallery.story">Data storytelling</option>
+            <option value="sports" data-i18n="gallery.sports">Sports</option>
+            <option value="environment" data-i18n="gallery.environment">Cities &amp; environment</option>
+          </select>
+        </label>
+        <label for="project-collection"><span data-i18n="gallery.collection">Collection</span>
+          <select id="project-collection" aria-controls="gallery-grid">
+            <option value="all" data-i18n="gallery.allCollections">All collections</option>
+            <option value="business" data-i18n="gallery.business">Business cases</option>
+            <option value="community" data-i18n="gallery.community">Microsoft Community</option>
+            <option value="champs" data-i18n="filter.champs">World Champs</option>
+            <option value="labs" data-i18n="gallery.labs">Labs</option>
+          </select>
+        </label>
+        <button type="button" class="text-link" id="reset-project-filters" data-i18n="gallery.reset" hidden>Clear filters</button>
+        <p class="project-count" aria-live="polite"><span data-count>26</span> <span data-i18n="gallery.count">projects</span></p>
+      </div>
+      <div class="gallery-dialog-scroll" id="gallery-scroll">
+        <p hidden id="no-project-matches" data-i18n="gallery.empty">No projects match those tags.</p>
+        <div class="project-grid" id="gallery-grid"></div>
+      </div>
+    </dialog>
     <dialog id="project-dialog" aria-labelledby="dialog-title">
       <button
         type="button"
