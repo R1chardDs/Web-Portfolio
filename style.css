@@ -1132,7 +1132,12 @@ dialog.gallery-dialog {
   overscroll-behavior: contain;
   padding: 22px 28px max(28px, env(safe-area-inset-bottom));
 }
-.gallery-dialog-scroll .project-grid { align-content: start; }
+.gallery-dialog-scroll .project-grid,
+.gallery-dialog-scroll .project-grid.reveal-item {
+  align-content: start;
+  opacity: 1;
+  transform: none;
+}
 #no-project-matches { margin-bottom: 1rem; }
 @media (max-width: 640px) {
   .gallery-more { width: 100%; gap: 12px; padding: 12px; }

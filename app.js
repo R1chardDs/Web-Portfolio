@@ -477,7 +477,7 @@ function buildInquiryMailto(subject, body) {
     const index = cards.findIndex((card) => card.id === `project-${id}`);
     if (index < 0) return;
     const card = cards[index];
-    if (index >= selectionSize || galleryDialog.open) {
+    if (galleryDialog.open) {
       if (!cardMatchesFilters(card)) {
         topic.value = "all";
         collection.value = "all";
@@ -486,7 +486,7 @@ function buildInquiryMailto(subject, body) {
       const clone = galleryDialog.querySelector(`[data-open-project="${CSS.escape(id)}"]`);
       clone?.closest(".project-card")?.scrollIntoView({ block: "nearest" });
       dialogTrigger = clone || card.querySelector("[data-open-project]");
-    } else dialogTrigger = card.querySelector("[data-open-project]");
+    } else dialogTrigger = card.hidden ? openGalleryButton : card.querySelector("[data-open-project]");
     showProject(id);
     dialog.scrollTop = 0;
   }
@@ -696,6 +696,7 @@ function buildInquiryMailto(subject, body) {
         ".section-heading, .metrics-grid, .offer-grid, .engineering-grid, .recognition, .project-grid, .about-grid, .cert-grid, .contact-grid",
       )
       .forEach((element) => {
+        if (element.closest("#gallery-dialog")) return;
         element.classList.add("reveal-item");
         revealObserver.observe(element);
       });
