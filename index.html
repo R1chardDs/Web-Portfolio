@@ -39,9 +39,9 @@
       rel="stylesheet"
     />
     <script src="theme-init.js?v=visual-20261113"></script>
-    <link rel="stylesheet" href="style.css?v=services-20261202" />
-    <script src="content.js?v=gallery-20261211" defer></script>
-    <script src="app.js?v=gallery-20261211" defer></script>
+    <link rel="stylesheet" href="style.css?v=modal-closed-20261211" />
+    <script src="content.js?v=modal-closed-20261211" defer></script>
+    <script src="app.js?v=modal-closed-20261211" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -2506,7 +2506,7 @@ Approximate timeline:</textarea
         >
       </div>
     </footer>
-    <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-dialog-title">
+    <dialog id="gallery-dialog" class="gallery-dialog" hidden aria-labelledby="gallery-dialog-title">
       <div class="gallery-dialog-bar">
         <div class="gallery-dialog-intro">
           <p class="eyebrow" data-i18n="gallery.dialogEyebrow">Report ecosystem</p>
@@ -2549,7 +2549,7 @@ Approximate timeline:</textarea
         <div class="project-grid" id="gallery-grid"></div>
       </div>
     </dialog>
-    <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <dialog id="project-dialog" hidden aria-labelledby="dialog-title">
       <button
         type="button"
         id="close-dialog"

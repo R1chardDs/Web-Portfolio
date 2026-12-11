@@ -124,6 +124,12 @@ p {
 [hidden] {
   display: none !important;
 }
+/* Closed dialogs stay out of the page. An author display value such as
+   flex beats the user-agent dialog:not([open]) { display: none } rule and
+   would paint the gallery in normal flow under the footer. */
+dialog:not([open]) {
+  display: none !important;
+}
 .container {
   max-width: 1280px;
   width: calc(100% - 112px);
@@ -1090,7 +1096,6 @@ h1 {
 }
 :root[data-theme="dark"] .gallery-more { box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35); }
 dialog.gallery-dialog {
-  display: flex;
   flex-direction: column;
   width: min(1120px, calc(100vw - 48px));
   max-width: 1120px;
@@ -1099,6 +1104,9 @@ dialog.gallery-dialog {
   overflow: hidden;
   padding: 0;
   border-radius: 10px;
+}
+dialog.gallery-dialog[open] {
+  display: flex;
 }
 .gallery-dialog-bar {
   display: flex;
