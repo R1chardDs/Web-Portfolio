@@ -5,7 +5,7 @@ Portafolio bilingüe de consultoría independiente en datos, inteligencia de neg
 ## Archivos
 
 - `index.html`: contenido inicial en inglés, estructura accesible y metadatos.
-- `content.js`: textos en español e inglés, tres servicios de consultoría, un catálogo de 17 proyectos y ocho casos de ingeniería y laboratorios.
+- `content.js`: textos en español e inglés, cuatro servicios de consultoría, un catálogo de 17 proyectos y ocho casos de ingeniería y laboratorios.
 - `theme-init.js`: aplica la preferencia de tema antes de cargar los estilos.
 - `app.js`: idioma, filtros, detalles de proyectos y borrador de correo.
 - `style.css`: identidad visual y estilos responsive.
