@@ -34,7 +34,7 @@ Dominio principal: https://richardampie.com/. GitHub Pages conserva la publicaci
 
 ## Criterio editorial
 
-- Las cifras actualizadas por Richard en noviembre de 2026 son más de 100 reportes migrados directamente a Power BI y más de 50 auditados en distintas empresas. Las ~150 migraciones adicionales corresponden a proyectos que lideró.
+- Las cifras actualizadas por Richard el 26 de diciembre de 2026 son más de 130 reportes desarrollados y más de 300 reportes auditados y supervisados. En Now Optics supervisa más de 120 reportes y migró más de 50. Esas cifras, junto con E. Chamorro Industrial, proyectos personales o de portafolio y consultoría independiente, sostienen los totales de trayectoria.
 - El plazo aproximado de medio día es experiencia propia con requisitos definidos, no un compromiso universal.
 - El reconocimiento enlaza al anuncio público de Judges’ Favorites. No se afirma haber ganado el campeonato ni se presenta un ranking específico sin una fuente que lo acredite.
 - Hay cuatro certificaciones obtenidas y dos en preparación.

@@ -68,7 +68,7 @@ window.PORTFOLIO = {
       "design.access": "Cómo facilito la lectura",
       "design.accessBody": "Uso títulos que explican la medida y el periodo. Acompaño el color con etiquetas o símbolos y reviso un contraste mínimo de 4,5:1 para texto normal. Ordeno la navegación con Tab según el recorrido de lectura y añado texto alternativo a los visuales informativos.",
       "design.source": "Guía de accesibilidad de Microsoft para Power BI ↗",
-      "services.auditRecord": "Más de 50 reportes auditados en distintas empresas. Ayudé a sus equipos a identificar y corregir problemas de rendimiento.",
+      "services.auditRecord": "He auditado y supervisado 300+ reportes a lo largo de mi trayectoria. Ayudé a sus equipos a identificar y corregir problemas de rendimiento.",
       "services.engineeringRecord": "Ingesta de datos de 3 horas a 1 hora.",
       "services.supportRecord": "Llevo los cambios de BI a producción con control de versiones y despliegue por ambientes (Dev/Test/Prod).",
       "services.aiRecord": "Los pipelines, las migraciones y el liderazgo de BI de este sitio son trabajo de producción que entregué. La IA amplía esa base de ingeniería y finanzas.",
@@ -174,8 +174,8 @@ window.PORTFOLIO = {
       "impact.title": "La mejora se mide\nen la operación.",
       "impact.body":
         "Experiencia en finanzas, ingeniería de datos y liderazgo de BI. Estos son algunos resultados de mi trayectoria profesional.",
-      "impact.metric1": "reportes que migré a Power BI",
-      "impact.metric1sub": "Además de ~150 migraciones lideradas.",
+      "impact.metric1": "reportes desarrollados",
+      "impact.metric1sub": "300+ reportes auditados y supervisados.",
       "impact.metric2": "en tiempo de ingesta de datos",
       "impact.metric2sub": "De 3 horas a 1 hora.",
       "impact.metric3": "menos uso de cómputo / capacidad Fabric",
@@ -183,7 +183,7 @@ window.PORTFOLIO = {
       "impact.metric4": "en el ciclo de liberación de BI",
       "impact.metric4sub": "Control de versiones y despliegues gobernados.",
       "impact.note":
-        "Las migraciones y auditorías son cifras acumuladas de mi trayectoria. Los cambios en tiempos y capacidad corresponden a proyectos concretos.",
+        "Las cifras de desarrollo y auditoría son acumuladas de mi trayectoria. Los cambios en tiempos y capacidad corresponden a proyectos concretos.",
       "services.tag": "CÓMO PUEDO AYUDARTE",
       "services.title":
         "¿Qué necesita hoy tu plataforma de datos?",
@@ -395,7 +395,7 @@ window.PORTFOLIO = {
       "design.access": "How I make reports easier to read",
       "design.accessBody": "I use titles that name the measure and period. I pair color with labels or symbols and check for at least 4.5:1 contrast on normal text. I set the tab order to follow the reading sequence and add alt text to informative visuals.",
       "design.source": "Microsoft’s guide to accessible Power BI reports ↗",
-      "services.auditRecord": "I’ve audited more than 50 reports across companies and helped their teams identify and fix performance issues.",
+      "services.auditRecord": "I’ve audited and supervised 300+ reports across my career and helped teams identify and fix performance issues.",
       "services.engineeringRecord": "Data ingestion reduced from 3 hours to 1 hour.",
       "services.supportRecord": "I move BI changes to production with version control and Dev/Test/Prod deployment.",
       "services.aiRecord": "The pipelines, migrations and BI leadership on this site are production work I delivered. AI extends that engineering and financial foundation.",
@@ -500,8 +500,8 @@ window.PORTFOLIO = {
       "impact.title": "Improvement shows up\nin the operation.",
       "impact.body":
         "Experience across finance, data engineering and BI leadership. Selected outcomes from my professional career.",
-      "impact.metric1": "reports migrated hands-on to Power BI",
-      "impact.metric1sub": "Plus ~150 additional migrations led.",
+      "impact.metric1": "reports developed",
+      "impact.metric1sub": "300+ reports audited and supervised.",
       "impact.metric2": "in data ingestion time",
       "impact.metric2sub": "From 3 hours to 1 hour.",
       "impact.metric3": "less Fabric compute / capacity usage",
@@ -509,7 +509,7 @@ window.PORTFOLIO = {
       "impact.metric4": "in the BI release cycle",
       "impact.metric4sub": "Version control and governed deployment.",
       "impact.note":
-        "Migration and audit counts span my career. The changes in time and capacity come from individual projects.",
+        "Development and audit counts span my career. The changes in time and capacity come from individual projects.",
       "services.tag": "HOW I CAN HELP",
       "services.title": "What does your data platform need today?",
       "services.body":
@@ -1835,8 +1835,8 @@ window.PORTFOLIO = {
         "A lakehouse/warehouse platform with incremental loading, partitioning and validation, alongside modernized models and reports.",
       ],
       result: [
-        "Ingesta de datos de 3 horas a 1 hora. En mi trayectoria: más de 100 reportes migrados directamente a Power BI y ~150 migraciones adicionales lideradas.",
-        "Data ingestion reduced from 3 hours to 1 hour. Across my career: more than 100 reports migrated hands-on to Power BI and ~150 additional migrations led.",
+        "Ingesta de datos de 3 horas a 1 hora. En mi trayectoria: más de 130 reportes desarrollados y 300+ reportes auditados y supervisados.",
+        "Data ingestion reduced from 3 hours to 1 hour. Across my career: more than 130 reports developed and 300+ reports audited and supervised.",
       ],
       group: "corporate",
       repo: null,

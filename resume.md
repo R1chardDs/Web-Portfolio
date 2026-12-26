@@ -14,7 +14,7 @@ I lead delivery from business requirements and semantic architecture through rep
 
 ## Selected career impact
 
-- Migrated 80+ reports hands-on and led ~150 additional migrations; post-update incidents reduced by ~90%.
+- Developed 130+ reports and audited and supervised 300+ reports; post-update incidents reduced by ~90%.
 - Reduced data ingestion from 3 hours to 1 hour and Fabric compute/capacity usage by ~50%.
 - Reduced BI release lead time from 72 hours to ~30 hours through version control and governed deployment.
 
@@ -28,7 +28,7 @@ These outcomes refer to specific professional projects and are not guarantees fo
 
 Previously: SQL & BI Developer Lead.
 
-Build and optimize Fabric and Power BI semantic models and SQL workloads. Delivered ~30 Tableau-to-Power BI migrations and new dashboards supporting 350+ users. Implemented PBIP source control with Azure DevOps and governed Dev/Test/Prod workspaces. Partner with Finance, Sales, Marketing and Operations on KPIs and reporting definitions.
+Supervise 120+ reports and build Fabric and Power BI semantic models and SQL workloads. Migrated 50+ reports to Power BI and delivered new dashboards supporting 350+ users. Implemented PBIP source control with Azure DevOps and governed Dev/Test/Prod workspaces. Partner with Finance, Sales, Marketing and Operations on KPIs and reporting definitions.
 
 ### Holding Group Echamorro Monisa · June 2021 to March 2025
 
