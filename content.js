@@ -68,6 +68,64 @@ window.PORTFOLIO = {
       "design.access": "Cómo facilito la lectura",
       "design.accessBody": "Uso títulos que explican la medida y el periodo. Acompaño el color con etiquetas o símbolos y reviso un contraste mínimo de 4,5:1 para texto normal. Ordeno la navegación con Tab según el recorrido de lectura y añado texto alternativo a los visuales informativos.",
       "design.source": "Guía de accesibilidad de Microsoft para Power BI ↗",
+      "solo.tag": "TRABAJO DIRECTO",
+      "solo.title": "Trabajás directamente conmigo.",
+      "solo.body": "Soy un consultor sénior que diseña y construye el trabajo. No hay intermediarios ni pases a perfiles junior.",
+      "solo.contact": "Trabajás directamente conmigo. Yo diseño y construyo el trabajo.",
+      "ladder.1": "Auditoría / Health Check",
+      "ladder.2": "Base de datos confiable",
+      "ladder.3": "Soporte continuo de BI",
+      "ladder.4": "Integraciones de IA opcionales",
+      "ladder.step2": "02 · Después",
+      "ladder.step3": "03 · Luego",
+      "ladder.step4": "04 · Opcional",
+      "flagship.tag": "OFERTA DE ENTRADA · 2–4 SEMANAS",
+      "flagship.cta": "Empezar con la auditoría",
+      "flagship.next": "Siguiente paso",
+      "flagship.nextBody": "Escribime por correo o WhatsApp. Después de una llamada de 30 minutos te envío una propuesta con alcance.",
+      "triggers.tag": "CUÁNDO ME LLAMAN",
+      "triggers.title": "Los problemas que suelen abrir la conversación.",
+      "triggers.1": "Procesos de reportería manual",
+      "triggers.2": "Cifras que no coinciden entre áreas",
+      "triggers.3": "Actualizaciones lentas en Power BI",
+      "triggers.4": "Costos altos de capacidad Fabric",
+      "triggers.5": "Migración desde Excel o Tableau",
+      "magnet.tag": "CHECKLIST GRATUITO",
+      "magnet.title": "Checklist de auditoría de Power BI y Microsoft Fabric",
+      "magnet.body": "Una revisión práctica de 1–2 páginas: rendimiento, modelo semántico, actualización e ingesta, gobierno PBIP y costo de capacidad Fabric.",
+      "magnet.cta": "Descargar el checklist",
+      "psr.tag": "CASOS PROFESIONALES",
+      "psr.title": "Problema, solución y resultado, por industria.",
+      "psr.body": "Trabajo profesional anonimizado. Cada caso usa solo resultados verificados de mi trayectoria.",
+      "psr.problem": "Problema",
+      "psr.solution": "Solución",
+      "psr.result": "Resultado",
+      "psr.retail.industry": "Retail",
+      "psr.retail.title": "Reportería en la que dirección puede confiar",
+      "psr.retail.problem": "Los equipos necesitaban un volumen alto de reportes, y los cambios posteriores eran difíciles de revisar antes de llegar a producción.",
+      "psr.retail.solution": "Desarrollé y supervisé reportes de Power BI, y puse las publicaciones bajo control de versiones con espacios Dev/Test/Prod.",
+      "psr.retail.result": "130+ reportes desarrollados y 300+ auditados y supervisados. El ciclo de liberación bajó de 72 horas a 30 horas.",
+      "psr.distribution.industry": "Distribución",
+      "psr.distribution.title": "Cargas de datos más rápidas y confiables",
+      "psr.distribution.problem": "Las cargas del almacén eran inestables y tardaban demasiado, así que los reportes esperaban los datos.",
+      "psr.distribution.solution": "Sustituí el almacén inestable de SSIS por un lakehouse en Microsoft Fabric con cargas incrementales, y concilié las cifras antes del cambio.",
+      "psr.distribution.result": "La ingesta de datos bajó de 3 horas a 1 hora.",
+      "psr.manufacturing.industry": "Manufactura",
+      "psr.manufacturing.title": "Capacidad Fabric bajo control",
+      "psr.manufacturing.problem": "Cargas concurrentes y consultas pesadas consumían más capacidad Fabric de la que la operación necesitaba.",
+      "psr.manufacturing.solution": "Medí el consumo y ajusté particionamiento, programación y consultas, con controles antes y después de cada carga.",
+      "psr.manufacturing.result": "Aproximadamente 50 % menos uso de cómputo y capacidad Fabric.",
+      "faq.tag": "PREGUNTAS FRECUENTES",
+      "faq.title": "Algunas respuestas antes de conversar.",
+      "faq.body": "Plazos, licencias, accesos y cómo empieza un trabajo. Cuando quieras, escribime directamente.",
+      "faq.q1": "¿Cuánto dura un trabajo?",
+      "faq.a1": "La Auditoría de Reportes y Datos toma 2–4 semanas. Una base en Fabric y Power BI suele tomar 4–12 semanas, por etapas. El soporte continuo es mensual. El trabajo opcional de IA se define cuando la plataforma ya es estable.",
+      "faq.q2": "¿Necesitamos licencias de Power BI o Fabric?",
+      "faq.a2": "Sí. Los reportes y modelos corren en su tenant de Microsoft. Trabajo con las licencias y la capacidad de Power BI y Fabric que ya tienen, o ayudo a dimensionar lo que la carga necesita. No revendo licencias.",
+      "faq.q3": "¿Cómo manejan el acceso a los datos y la seguridad?",
+      "faq.a3": "Empiezo con acceso de solo lectura siempre que se pueda. Los permisos se quedan en Microsoft Entra ID, con seguridad por fila y por objeto cuando los datos lo requieren. No copio datos de producción a herramientas personales.",
+      "faq.q4": "¿Cómo empieza un trabajo?",
+      "faq.a4": "Escribime por correo o WhatsApp. Conversamos 30 minutos y después te envío una propuesta con alcance, plazo y lo que necesito de tu equipo.",
       "services.auditRecord": "He auditado y supervisado 300+ reportes a lo largo de mi trayectoria. Ayudé a sus equipos a identificar y corregir problemas de rendimiento.",
       "services.engineeringRecord": "Ingesta de datos de 3 horas a 1 hora.",
       "services.supportRecord": "Llevo los cambios de BI a producción con control de versiones y despliegue por ambientes (Dev/Test/Prod).",
@@ -188,7 +246,7 @@ window.PORTFOLIO = {
       "services.title":
         "¿Qué necesita hoy tu plataforma de datos?",
       "services.body":
-        "Partimos de la decisión que tu equipo necesita tomar y acordamos cómo medir la mejora.",
+        "Partimos de la decisión que tu equipo necesita tomar y acordamos cómo medir la mejora. El trabajo se mantiene en Power BI y Microsoft Fabric.",
       "services.deliver": "Qué recibís",
       "services.cta": "Consultar por este servicio",
       "method.tag": "MI FORMA DE TRABAJAR",
@@ -248,7 +306,7 @@ window.PORTFOLIO = {
       "about.body2":
         "Actualmente lidero la inteligencia de negocio y el desarrollo de datos, conectando las prioridades del negocio con la arquitectura, el trabajo del equipo y la entrega. He dirigido migraciones de Tableau a Power BI en distintas empresas, construido plataformas en Microsoft Fabric y establecido procesos de desarrollo, automatización y entrega que el equipo pueda mantener.",
       "about.owner":
-        "Trabajás directamente conmigo: entendemos el problema, definimos qué conviene resolver y llevamos la solución hasta su puesta en marcha, con documentación y transferencia de conocimiento.",
+        "Trabajás directamente conmigo. Diseño y construyo la solución, sin intermediarios ni pases a perfiles junior, hasta la puesta en marcha, con documentación y transferencia de conocimiento.",
       "about.experience": "Experiencia profesional",
       "about.nowDates": "Abril de 2025 – actualidad",
       "about.nowRole": "Supervisor de inteligencia de negocio y desarrollo de datos",
@@ -395,6 +453,64 @@ window.PORTFOLIO = {
       "design.access": "How I make reports easier to read",
       "design.accessBody": "I use titles that name the measure and period. I pair color with labels or symbols and check for at least 4.5:1 contrast on normal text. I set the tab order to follow the reading sequence and add alt text to informative visuals.",
       "design.source": "Microsoft’s guide to accessible Power BI reports ↗",
+      "solo.tag": "DIRECT ENGAGEMENT",
+      "solo.title": "You work directly with me.",
+      "solo.body": "I am a senior consultant who designs and builds the work myself. There are no intermediaries and no junior handoffs.",
+      "solo.contact": "You work directly with me. I design and build the work myself.",
+      "ladder.1": "Audit / Health Check",
+      "ladder.2": "Reliable Data Foundation",
+      "ladder.3": "Ongoing BI Support",
+      "ladder.4": "Optional AI integrations",
+      "ladder.step2": "02 · Next",
+      "ladder.step3": "03 · Then",
+      "ladder.step4": "04 · Optional",
+      "flagship.tag": "ENTRY ENGAGEMENT · 2–4 WEEKS",
+      "flagship.cta": "Start with the Health Check",
+      "flagship.next": "Next step",
+      "flagship.nextBody": "Email me or write on WhatsApp. After a 30-minute call I send a scoped proposal.",
+      "triggers.tag": "WHEN COMPANIES CALL ME",
+      "triggers.title": "The problems that usually start the conversation.",
+      "triggers.1": "Manual reporting processes",
+      "triggers.2": "Numbers that don’t match across areas",
+      "triggers.3": "Slow Power BI refreshes",
+      "triggers.4": "High Fabric capacity costs",
+      "triggers.5": "Migrating from Excel or Tableau",
+      "magnet.tag": "FREE CHECKLIST",
+      "magnet.title": "Power BI & Microsoft Fabric Audit Checklist",
+      "magnet.body": "A practical 1–2 page review of performance, the semantic model, refresh and ingestion, PBIP governance and Fabric capacity cost.",
+      "magnet.cta": "Download the checklist",
+      "psr.tag": "PROFESSIONAL CASES",
+      "psr.title": "Problem, solution and result, by industry.",
+      "psr.body": "Anonymized professional work. Each case uses only verified outcomes from my career.",
+      "psr.problem": "Problem",
+      "psr.solution": "Solution",
+      "psr.result": "Result",
+      "psr.retail.industry": "Retail",
+      "psr.retail.title": "Reporting that leadership can trust",
+      "psr.retail.problem": "Teams needed a large set of reports, and later changes were hard to review before they reached production.",
+      "psr.retail.solution": "I developed and supervised Power BI reports, then put releases under version control with Dev/Test/Prod workspaces.",
+      "psr.retail.result": "130+ reports developed and 300+ audited and supervised. Release cycle reduced from 72 hours to 30 hours.",
+      "psr.distribution.industry": "Distribution",
+      "psr.distribution.title": "Faster, more reliable data loads",
+      "psr.distribution.problem": "Warehouse loads were unstable and took too long, so reports waited on the data.",
+      "psr.distribution.solution": "I replaced the unstable SSIS warehouse with a Microsoft Fabric lakehouse and incremental loads, then reconciled the figures before cutover.",
+      "psr.distribution.result": "Data ingestion reduced from 3 hours to 1 hour.",
+      "psr.manufacturing.industry": "Manufacturing",
+      "psr.manufacturing.title": "Fabric capacity under control",
+      "psr.manufacturing.problem": "Concurrent loads and heavy queries consumed more Fabric capacity than the operation needed.",
+      "psr.manufacturing.solution": "I measured consumption, then tuned partitioning, scheduling and queries with checks before and after each load.",
+      "psr.manufacturing.result": "Approximately 50% less Fabric compute and capacity usage.",
+      "faq.tag": "FAQ",
+      "faq.title": "A few answers before we talk.",
+      "faq.body": "Timelines, licenses, access and how an engagement starts. Write to me directly when you are ready.",
+      "faq.q1": "How long does an engagement take?",
+      "faq.a1": "The BI & Reporting Health Check takes 2–4 weeks. A Fabric and Power BI foundation is usually 4–12 weeks, delivered in stages. Ongoing support is monthly. Optional AI work is scoped after the platform is stable.",
+      "faq.q2": "Do we need Power BI or Fabric licenses?",
+      "faq.a2": "Yes. Reports and models run in your Microsoft tenant. I work with the Power BI and Fabric licenses and capacity you already have, or help you size what the workload needs. I do not resell licenses.",
+      "faq.q3": "How do you handle data access and security?",
+      "faq.a3": "I start with read-only access wherever possible. Permissions stay in Microsoft Entra ID, with row-level and object-level security where the data requires it. I do not copy production data into personal tools.",
+      "faq.q4": "How does an engagement start?",
+      "faq.a4": "Email me or write on WhatsApp. We have a 30-minute conversation, then I send a proposal with scope, timeline and what I need from your team.",
       "services.auditRecord": "I’ve audited and supervised 300+ reports across my career and helped teams identify and fix performance issues.",
       "services.engineeringRecord": "Data ingestion reduced from 3 hours to 1 hour.",
       "services.supportRecord": "I move BI changes to production with version control and Dev/Test/Prod deployment.",
@@ -513,7 +629,7 @@ window.PORTFOLIO = {
       "services.tag": "HOW I CAN HELP",
       "services.title": "What does your data platform need today?",
       "services.body":
-        "We start with the decision your team needs to make and agree on how to measure the improvement.",
+        "We start with the decision your team needs to make and agree on how to measure the improvement. The work stays in Power BI and Microsoft Fabric.",
       "services.deliver": "What you receive",
       "services.cta": "Discuss this service",
       "method.tag": "HOW I WORK",
@@ -571,7 +687,7 @@ window.PORTFOLIO = {
       "about.body2":
         "Today I lead business intelligence and data development, connecting business priorities with architecture, team execution and delivery. My experience includes leading Tableau-to-Power BI migrations across companies, building Microsoft Fabric platforms and establishing development, automation and delivery processes that teams can maintain.",
       "about.owner":
-        "You work directly with me: we understand the problem, define what is worth solving and carry the solution through implementation, with documentation and knowledge transfer.",
+        "You work directly with me. I design and build the solution myself, with no intermediaries or junior handoffs, through implementation, documentation and knowledge transfer.",
       "about.experience": "Professional experience",
       "about.nowDates": "April 2025 – present",
       "about.nowRole": "Business Intelligence & Data Development Supervisor",
@@ -664,12 +780,12 @@ window.PORTFOLIO = {
       "id": "bi-diagnostic",
       "n": "01",
       "title": [
-        "Auditoría de BI",
-        "BI performance audit"
+        "Auditoría de Reportes y Datos",
+        "BI & Reporting Health Check"
       ],
       "intro": [
-        "Si dos reportes dan márgenes distintos o una carga termina después del cierre, sigo una cifra desde el reporte hasta el origen para encontrar la causa.",
-        "If two reports disagree on margin or a refresh misses the close, I trace one number from the report to its source to find the cause."
+        "Si dos reportes dan cifras distintas o una actualización llega tarde, sigo un número desde el reporte hasta el origen para encontrar la causa.",
+        "If two reports disagree or a refresh arrives late, I trace one number from the report to its source to find the cause."
       ],
       "items": [
         [
@@ -700,11 +816,11 @@ window.PORTFOLIO = {
         }
       ],
       "headline": [
-        "Auditoría de BI",
-        "BI performance audit"
+        "Auditoría de Reportes y Datos",
+        "BI & Reporting Health Check"
       ],
       "summary": [
-        "Rastreo cifras que no coinciden y cargas que llegan tarde. Recibís las causas, las correcciones prioritarias y una forma de comprobar cada mejora.",
+        "Rastreo cifras que no coinciden y actualizaciones que llegan tarde. Recibís las causas, las correcciones prioritarias y una forma de comprobar cada mejora.",
         "I trace conflicting figures and late refreshes back to their source. You get the root causes, a prioritized fix list and a way to test each improvement."
       ]
     },
@@ -712,8 +828,8 @@ window.PORTFOLIO = {
       "id": "fabric-data-engineering",
       "n": "02",
       "title": [
-        "Ingeniería de datos en Fabric",
-        "Data engineering in Fabric"
+        "Base de datos confiable en Microsoft Fabric y Power BI",
+        "Reliable Data Foundation on Microsoft Fabric & Power BI"
       ],
       "intro": [
         "Si el cierre depende de archivos que alguien consolida a mano, automatizo ese flujo. Si además necesitás migrar el DWH a Fabric, traslado las cargas por etapas y concilio los totales con Finanzas antes de cambiar la fuente de los reportes.",
@@ -756,14 +872,14 @@ window.PORTFOLIO = {
         {
           "id": "finance-automation",
           "label": [
-            "Automatización financiera · Cierre de 5 a 2,5 días",
-            "Finance automation · Month-end close from 5 to 2.5 days"
+            "Reportería automatizada · Menos trabajo manual",
+            "Automated reporting · Less manual work"
           ]
         }
       ],
       "headline": [
-        "Ingeniería de datos en Fabric",
-        "Data engineering in Fabric"
+        "Base de datos confiable en Microsoft Fabric y Power BI",
+        "Reliable Data Foundation on Microsoft Fabric & Power BI"
       ],
       "summary": [
         "Migro tu almacén de datos (DWH) y automatizo cargas con pipelines incrementales. Antes del cambio, concilio las cifras con tu equipo para que los reportes sigan siendo confiables.",
@@ -772,10 +888,10 @@ window.PORTFOLIO = {
     },
     {
       "id": "automation-ai",
-      "n": "03",
+      "n": "04",
       "title": [
-        "Automatización e IA en Fabric y Power BI",
-        "Automation & AI in Fabric and Power BI"
+        "Integraciones opcionales de IA y automatización empresarial",
+        "Optional Enterprise AI & Automation Integrations"
       ],
       "intro": [
         "Si tu equipo quiere IA en la plataforma analítica, la implemento donde ya viven los datos. Conecto Fabric y Power BI mediante MCP, automatizo el recorrido desde el ETL hasta el reporte publicado y mantengo la arquitectura, las reglas de negocio y la revisión bajo mi dirección. Es ingeniería de producción amplificada por IA.",
@@ -804,8 +920,8 @@ window.PORTFOLIO = {
         {
           "id": "finance-automation",
           "label": [
-            "Automatización financiera · Cierre de 5 a 2,5 días",
-            "Finance automation · Month-end close from 5 to 2.5 days"
+            "Reportería automatizada · Menos trabajo manual",
+            "Automated reporting · Less manual work"
           ]
         },
         {
@@ -824,20 +940,20 @@ window.PORTFOLIO = {
         }
       ],
       "headline": [
-        "Automatización e IA empresarial",
-        "Automation & enterprise AI"
+        "Integraciones de IA y automatización empresarial",
+        "Enterprise AI & Automation Integrations"
       ],
       "summary": [
-        "Implemento IA dentro de Microsoft Fabric y Power BI como parte de una plataforma gobernada: MCP, pipelines, modelos semánticos y reportes. El trabajo se apoya en la ingeniería de producción que ves en este sitio.",
-        "I implement AI inside Microsoft Fabric and Power BI as part of a governed platform: MCP, pipelines, semantic models and reports. The work rests on the production engineering shown across this site."
+        "Cuando la organización lo requiere, implemento IA dentro de Microsoft Fabric y Power BI como parte de una plataforma gobernada: MCP, pipelines, modelos semánticos y reportes.",
+        "When the organization requires it, I implement AI inside Microsoft Fabric and Power BI as part of a governed platform: MCP, pipelines, semantic models and reports."
       ]
     },
     {
       "id": "monthly-data-support",
-      "n": "04",
+      "n": "03",
       "title": [
-        "Acompañamiento mensual de BI",
-        "Monthly BI support"
+        "Soporte continuo de BI y gobierno",
+        "Ongoing BI Support & Governance"
       ],
       "intro": [
         "Cuando la plataforma ya está en producción, trabajo con tu equipo sobre las cargas que fallan, los cambios que esperan despliegue y los procesos que siguen siendo manuales.",
@@ -872,8 +988,8 @@ window.PORTFOLIO = {
         }
       ],
       "headline": [
-        "Acompañamiento mensual de BI",
-        "Monthly BI support"
+        "Soporte continuo de BI y gobierno",
+        "Ongoing BI Support & Governance"
       ],
       "summary": [
         "Trabajo mes a mes con tu equipo para resolver fallas y mejorar la plataforma. Acordamos prioridades y entrego cambios probados, con documentación para operarlos.",
@@ -1784,7 +1900,7 @@ window.PORTFOLIO = {
     {
       id: "bi-governance",
       inquiry: ["Quiero revisar cómo probamos, versionamos y desplegamos los cambios de BI.", "I’d like to review how we test, version and deploy BI changes."],
-      title: ["DevOps para Power BI", "DevOps for Power BI"],
+      title: ["Retail · DevOps para Power BI", "Retail · DevOps for Power BI"],
       desc: [
         "Un flujo de desarrollo trazable para llevar los cambios de Power BI desde desarrollo hasta producción.",
         "A traceable development workflow for taking Power BI changes from development to production.",
@@ -1819,7 +1935,7 @@ window.PORTFOLIO = {
     {
       id: "dwh-migration",
       inquiry: ["Queremos migrar nuestro almacén de datos y sus cargas a Fabric. Me gustaría definir un piloto y cómo conciliar las cifras antes del cambio.", "We want to migrate our warehouse and its loads to Fabric. I’d like to scope a pilot and agree on how to reconcile the numbers before cutover."],
-      title: ["De SSIS a Microsoft Fabric", "From SSIS to Microsoft Fabric"],
+      title: ["Distribución · De SSIS a Microsoft Fabric", "Distribution · From SSIS to Microsoft Fabric"],
       desc: [
         "Evolución de un entorno SSIS hacia Microsoft Fabric, acompañada por la migración de Tableau y Excel a Power BI.",
         "Evolution from an SSIS environment to Microsoft Fabric, alongside a Tableau and Excel migration to Power BI.",
@@ -1853,43 +1969,43 @@ window.PORTFOLIO = {
     },
     {
       id: "finance-automation",
-      inquiry: ["Quiero automatizar la consolidación de fuentes para reducir trabajo manual durante el cierre.", "I’d like to automate source consolidation and reduce manual work during the close."],
-      title: ["Finanzas y OPEX automatizados", "Automated finance & OPEX"],
+      inquiry: ["Quiero automatizar la consolidación de fuentes para reducir el trabajo manual de reportería.", "I’d like to automate source consolidation and reduce manual reporting work."],
+      title: ["Distribución · Reportería automatizada", "Distribution · Automated reporting"],
       desc: [
-        "Integración de fuentes financieras para reducir trabajo manual y mantener indicadores consistentes.",
-        "Financial source integration to reduce manual work and maintain consistent metrics.",
+        "Integración de fuentes de negocio para reducir trabajo manual y mantener indicadores consistentes.",
+        "Business source integration to reduce manual work and maintain consistent metrics.",
       ],
       stack: "Softland ERP · REST APIs · SQL Server · DAX",
       flow: ["ERP / APIs", "SQL", "KPIs"],
       problem: [
-        "Conciliaciones y distribución manual de información que retrasaban el análisis y el cierre.",
-        "Manual reconciliation and information distribution delaying analysis and financial close.",
+        "Conciliaciones y distribución manual de información que retrasaban el análisis.",
+        "Manual reconciliation and information distribution delaying analysis.",
       ],
       approach: [
         "Conexión de fuentes de negocio con SQL Server y Power BI, estandarización de indicadores y automatización de actualización y entrega de reportes.",
         "Business source connections to SQL Server and Power BI, standardized metrics and automated report refresh and delivery.",
       ],
       result: [
-        "En la experiencia profesional relacionada, el cierre mensual pasó de 5 días a 2.5 días.",
-        "In the related professional experience, month-end close decreased from 5 days to 2.5 days.",
+        "La reportería manual se sustituyó por actualización y entrega automatizadas, así que el equipo dedicó menos tiempo a armar las mismas cifras a mano.",
+        "Manual reporting was replaced with automated refresh and delivery, so teams spent less time assembling the same figures by hand.",
       ],
       group: "corporate",
       repo: null,
       fullTitle: [
-        "Reportería de márgenes y OPEX automatizada",
-        "Automated margin & OPEX reporting",
+        "Reportería automatizada",
+        "Automated reporting",
       ],
       teaser: [
         "Indicadores al día y menos trabajo manual.",
         "Up-to-date metrics and less manual work.",
       ],
-      signal: ["5 d → 2.5 d", "5 d → 2.5 d"],
-      signalLabel: ["Cierre mensual", "Month-end close"],
+      signal: ["Menos manual", "Less manual"],
+      signalLabel: ["Trabajo de reportería", "Reporting work"],
     },
     {
       id: "fabric-capacity",
       inquiry: ["Quiero identificar qué cargas consumen más capacidad Fabric y cómo medir una mejora.", "I’d like to identify which workloads use the most Fabric capacity and how to measure an improvement."],
-      title: ["Capacidad Fabric optimizada", "Optimized Fabric capacity"],
+      title: ["Manufactura · Capacidad Fabric optimizada", "Manufacturing · Optimized Fabric capacity"],
       desc: [
         "Ajuste de cargas y consultas para aprovechar mejor la capacidad de la plataforma analítica.",
         "Workload and query tuning to make better use of analytics platform capacity.",
