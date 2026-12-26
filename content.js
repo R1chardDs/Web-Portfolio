@@ -48,7 +48,7 @@ window.PORTFOLIO = {
       "tech.azure": "En Azure aprovisiono bases de datos y almacenamiento en la nube. Configuro el acceso y monitoreo el uso para ajustar los recursos a la carga de trabajo.",
       "tech.sql-server": "En SQL Server diseño tablas e índices, optimizo consultas y concilio transacciones con los totales que llegan al reporte.",
       "tech.python": "Con Python conecto APIs, transformo archivos y automatizo pruebas de calidad para detectar registros incompletos antes de que lleguen al reporte.",
-      "tech.agents": "Los agentes de IA usan mis guías y las reglas acordadas con el negocio para preparar código, medidas y visuales. Reviso los cálculos y pruebo el reporte antes de publicarlo.",
+      "tech.agents": "Implemento agentes de IA dentro de Microsoft Fabric y Power BI, incluidas conexiones MCP a modelos y fuentes gobernadas. Trabajan bajo mi arquitectura, las reglas de negocio y mi revisión, desde los pipelines hasta el reporte publicado.",
       "tech.agentLabel": "Agentes de IA",
       "practice.value": "Acuerdo con Finanzas cómo se calcula el margen y quién mantiene esa definición. Una carga actualiza la tabla de ventas y los reportes reutilizan las mismas medidas. El linaje muestra qué reportes probar antes de cambiar una regla.",
       "lineage.title": "Linaje del modelo · Pillow & Key",
@@ -71,6 +71,7 @@ window.PORTFOLIO = {
       "services.auditRecord": "Más de 50 reportes auditados en distintas empresas. Ayudé a sus equipos a identificar y corregir problemas de rendimiento.",
       "services.engineeringRecord": "Ingesta de datos de 3 horas a 1 hora.",
       "services.supportRecord": "Llevo los cambios de BI a producción con control de versiones y despliegue por ambientes (Dev/Test/Prod).",
+      "services.aiRecord": "Los pipelines, las migraciones y el liderazgo de BI de este sitio son trabajo de producción que entregué. La IA amplía esa base de ingeniería y finanzas.",
       "services.start": "Todo empieza con una llamada de 30 min sin costo. Después te envío una propuesta con alcance y plazos.",
       "services.for": "Para quién",
       "services.timeline": "Duración típica",
@@ -88,6 +89,10 @@ window.PORTFOLIO = {
       "services.supportTimeline": "contrato mensual renovable; primer ciclo sugerido de 3 meses.",
       "services.supportStarts": "llamada de descubrimiento y una primera semana de revisión de la plataforma para armar la lista inicial.",
       "services.supportNeeds": "acceso al espacio de trabajo y a Azure DevOps o equivalente, una persona que priorice cada mes y un canal para avisos de fallas.",
+      "services.aiFor": "equipos que ya operan Fabric o Power BI y quieren implementar IA como parte de esa plataforma, con gobernanza y una entrega que se pueda mantener.",
+      "services.aiTimeline": "4 a 8 semanas, según las fuentes, los modelos y el alcance de la automatización, por etapas.",
+      "services.aiStarts": "llamada de descubrimiento de 30 min y revisión de la plataforma actual, el modelo de acceso y los procesos que querés automatizar.",
+      "services.aiNeeds": "acceso al entorno (dev primero), lista de fuentes y reportes críticos, y una persona que confirme reglas de negocio y permisos.",
       "services.details": "Ver detalles",
       "services.examples": "Casos relacionados",
       "services.close": "Cerrar detalles del servicio",
@@ -152,7 +157,7 @@ window.PORTFOLIO = {
       "hero.eyebrow": "FINANZAS, DATOS E INTELIGENCIA DE NEGOCIO",
       "hero.title": "Menos trabajo manual.\nMás capacidad\npara decidir.",
       "hero.body":
-        "Llevo cinco años trabajando entre finanzas, ingeniería de datos e inteligencia de negocio. Como líder de BI y desarrollo de datos, ayudo a Finanzas y Operaciones a confiar en sus cifras. Migro almacenes de datos, automatizo cargas y aplico IA donde le ahorra trabajo al equipo.",
+        "Llevo cinco años trabajando entre finanzas, ingeniería de datos e inteligencia de negocio. Como líder de BI y desarrollo de datos, ayudo a Finanzas y Operaciones a confiar en sus cifras. Migro almacenes de datos, automatizo cargas e implemento IA dentro de Fabric y Power BI sobre esa misma base de producción.",
       "hero.primary": "Hablemos de tu proyecto",
       "hero.secondary": "Explorar mi trabajo",
       "hero.signature":
@@ -190,7 +195,7 @@ window.PORTFOLIO = {
       "method.title":
         "La IA acelera la ejecución.\nEl criterio dirige el resultado.",
       "method.body":
-        "Convierto conocimiento técnico, reglas de negocio y estándares de diseño en un flujo de desarrollo asistido por agentes. Mantengo la dirección de arquitectura, la lógica del negocio y la revisión de cada entrega.",
+        "Implemento IA dentro de la plataforma de Fabric y Power BI, desde los pipelines y el modelo semántico hasta el desarrollo del reporte. MCP y la automatización gobernada aceleran la ejecución. Mantengo la dirección de arquitectura, la lógica del negocio y la revisión de cada entrega.",
       "method.before": "Antes",
       "method.after": "En mi flujo actual",
       "method.days": "Días",
@@ -208,7 +213,7 @@ window.PORTFOLIO = {
         "Datos, modelo semántico y guías reutilizables de desarrollo.",
       "method.step3": "Construir",
       "method.step3body":
-        "Agentes de IA ejecutan tareas bajo dirección técnica.",
+        "Agentes de IA ejecutan tareas gobernadas en la plataforma, bajo mi dirección técnica.",
       "method.step4": "Validar y entregar",
       "method.step4body":
         "Revisión de lógica, visuales, publicación y documentación.",
@@ -264,7 +269,7 @@ window.PORTFOLIO = {
       "cert.dp700": "Crear y supervisar procesos que reúnen datos de distintos sistemas en Fabric y los preparan para el análisis.",
       "cert.dp600": "Preparar datos en Fabric con SQL y crear modelos compartidos para que los reportes de Power BI calculen las ventas y los márgenes de la misma manera.",
       "cert.pl300": "Convertir una pregunta de negocio en un reporte interactivo al depurar los datos, definir indicadores y elegir gráficos que expliquen el resultado.",
-      "cert.ai900": "Cubre aprendizaje automático, IA generativa y uso responsable en Azure. Aplico esos principios al revisar los cálculos que proponen mis agentes de IA.",
+      "cert.ai900": "Cubre aprendizaje automático, IA generativa y uso responsable en Azure. Aplico esos principios al implementar IA dentro de Fabric y Power BI, con revisión antes de que algo llegue a producción.",
       "cert.dp800": "Diseñar bases de datos para aplicaciones de IA con búsquedas que encuentran registros por su significado, incluso cuando se usan otras palabras.",
       "cert.dp300": "Mantener las bases de datos disponibles, optimizar consultas lentas y restaurar los datos desde copias de seguridad ante una falla.",
       "cert.additionalTitle": "Certificaciones de otras plataformas",
@@ -370,7 +375,7 @@ window.PORTFOLIO = {
       "tech.azure": "I use Azure to provision cloud databases and storage, manage access and monitor usage so resources match the workload.",
       "tech.sql-server": "I use SQL Server to design tables and indexes, tune queries and reconcile transactions against the totals in a report.",
       "tech.python": "I use Python to connect APIs, transform files and automate quality checks that catch incomplete records before they reach a report.",
-      "tech.agents": "AI agents use my development guides and agreed business rules to draft code, measures and visuals. I review the calculations and test the report before publication.",
+      "tech.agents": "I implement AI agents inside Microsoft Fabric and Power BI, including MCP connections to governed models and sources. They work under my architecture, business rules and review, from pipelines through the published report.",
       "tech.agentLabel": "AI agents",
       "practice.value": "I agree with Finance on how to calculate margin and who owns the definition. One refresh updates the sales table, and the reports reuse the same measures. Lineage shows which reports to test before a rule changes.",
       "lineage.title": "Model lineage · Pillow & Key",
@@ -393,6 +398,7 @@ window.PORTFOLIO = {
       "services.auditRecord": "I’ve audited more than 50 reports across companies and helped their teams identify and fix performance issues.",
       "services.engineeringRecord": "Data ingestion reduced from 3 hours to 1 hour.",
       "services.supportRecord": "I move BI changes to production with version control and Dev/Test/Prod deployment.",
+      "services.aiRecord": "The pipelines, migrations and BI leadership on this site are production work I delivered. AI extends that engineering and financial foundation.",
       "services.start": "Everything starts with a free 30-minute call. Then I send a proposal with scope and timeline.",
       "services.for": "Who it's for",
       "services.timeline": "Typical timeline",
@@ -410,6 +416,10 @@ window.PORTFOLIO = {
       "services.supportTimeline": "renewable monthly engagement; suggested first 3-month cycle.",
       "services.supportStarts": "a discovery call and a first-week platform review to build the initial backlog.",
       "services.supportNeeds": "access to the workspace and Azure DevOps or equivalent, a person who sets priorities each month, and a channel for failure alerts.",
+      "services.aiFor": "teams that already run Fabric or Power BI and want AI implemented as part of that platform, with governance and a delivery they can maintain.",
+      "services.aiTimeline": "4-8 weeks, depending on sources, models and the automation scope, delivered in stages.",
+      "services.aiStarts": "a 30-minute discovery call and a review of the current platform, access model and the processes you want to automate.",
+      "services.aiNeeds": "environment access (dev first), a list of critical sources and reports, and a contact who can confirm business rules and permissions.",
       "services.details": "View details",
       "services.examples": "Related cases",
       "services.close": "Close service details",
@@ -474,7 +484,7 @@ window.PORTFOLIO = {
       "hero.eyebrow": "FINANCE, DATA & BUSINESS INTELLIGENCE",
       "hero.title": "Less manual work.\nMore room\nto make decisions.",
       "hero.body":
-        "I bring five years of experience across finance, data engineering and business intelligence. As a BI and Data Development leader, I help finance and operations teams trust their numbers. I migrate data warehouses, automate pipelines and apply AI where it saves the team time.",
+        "I bring five years of experience across finance, data engineering and business intelligence. As a BI and Data Development leader, I help finance and operations teams trust their numbers. I migrate data warehouses, automate pipelines and implement AI inside Fabric and Power BI on that same production foundation.",
       "hero.primary": "Let’s discuss your project",
       "hero.secondary": "Explore my work",
       "hero.signature": "Richard Ampié · Finance, engineering & BI leadership",
@@ -509,7 +519,7 @@ window.PORTFOLIO = {
       "method.tag": "HOW I WORK",
       "method.title": "AI accelerates execution.\nJudgment guides the outcome.",
       "method.body":
-        "I turn technical knowledge, business rules and design standards into an agent-assisted development workflow. I retain ownership of architecture, business logic and delivery review.",
+        "I implement AI inside the Fabric and Power BI platform, from pipelines and the semantic model through report development. MCP and governed automation speed execution. I retain ownership of architecture, business logic and delivery review.",
       "method.before": "Before",
       "method.after": "In my current workflow",
       "method.days": "Days",
@@ -526,7 +536,7 @@ window.PORTFOLIO = {
       "method.step2body":
         "Data, semantic model and reusable development guides.",
       "method.step3": "Build",
-      "method.step3body": "AI agents execute tasks under technical direction.",
+      "method.step3body": "AI agents execute governed platform tasks under my technical direction.",
       "method.step4": "Validate and deliver",
       "method.step4body":
         "Review of logic, visuals, publication and documentation.",
@@ -582,7 +592,7 @@ window.PORTFOLIO = {
       "cert.dp700": "Build and monitor pipelines that bring data from different systems into Fabric and prepare it for analysis.",
       "cert.dp600": "Use SQL to prepare data in Fabric and build shared models so Power BI reports calculate sales and margins consistently.",
       "cert.pl300": "Turn a business question into an interactive report by cleaning data, defining metrics and choosing visuals that explain the result.",
-      "cert.ai900": "Covers machine learning, generative AI and responsible use on Azure. I apply those principles when reviewing calculations drafted by AI agents.",
+      "cert.ai900": "Covers machine learning, generative AI and responsible use on Azure. I apply those principles when implementing AI inside Fabric and Power BI, with review before anything reaches production.",
       "cert.dp800": "Design databases for AI applications, including searches that find records by meaning even when the wording differs.",
       "cert.dp300": "Keep databases available, tune slow queries and restore data from backups when a service fails.",
       "cert.additionalTitle": "Certifications from other platforms",
@@ -761,8 +771,70 @@ window.PORTFOLIO = {
       ]
     },
     {
-      "id": "monthly-data-support",
+      "id": "automation-ai",
       "n": "03",
+      "title": [
+        "Automatización e IA en Fabric y Power BI",
+        "Automation & AI in Fabric and Power BI"
+      ],
+      "intro": [
+        "Si tu equipo quiere IA en la plataforma analítica, la implemento donde ya viven los datos. Conecto Fabric y Power BI mediante MCP, automatizo el recorrido desde el ETL hasta el reporte publicado y mantengo la arquitectura, las reglas de negocio y la revisión bajo mi dirección. Es ingeniería de producción amplificada por IA.",
+        "If your team wants AI in the analytics platform, I implement it where the data already lives. I connect Fabric and Power BI through MCP, automate the path from ETL to the published report, and keep architecture, business rules and review under my direction. This is production engineering amplified by AI."
+      ],
+      "items": [
+        [
+          "Un alcance de implementación que coloca la IA dentro de tu entorno de Fabric y Power BI, con acceso, linaje y revisión definidos antes de publicar.",
+          "A scoped implementation that places AI inside your Fabric and Power BI estate, with access, lineage and review defined before publication."
+        ],
+        [
+          "Conexiones MCP para que agentes autorizados trabajen con modelos semánticos y fuentes gobernadas, con los mismos permisos que ya usa el negocio.",
+          "MCP connections so authorized agents can work with semantic models and governed sources, under the permissions the business already uses."
+        ],
+        [
+          "Automatización de punta a punta, desde la ingesta y los pipelines hasta el modelado semántico y el desarrollo de reportes, con pruebas, documentación y una entrega que tu equipo pueda operar.",
+          "End-to-end automation from ingestion and pipelines through semantic modeling and report development, with tests, documentation and a handover your team can operate."
+        ]
+      ],
+      "tech": "Microsoft Fabric · Power BI · MCP · Python · Azure DevOps",
+      "inquiry": [
+        "Quiero conversar sobre implementar IA y automatización de punta a punta en nuestra plataforma de Fabric y Power BI.",
+        "I’d like to discuss implementing AI and end-to-end automation in our Fabric and Power BI platform."
+      ],
+      "proof": [
+        {
+          "id": "finance-automation",
+          "label": [
+            "Automatización financiera · Cierre de 5 a 2,5 días",
+            "Finance automation · Month-end close from 5 to 2.5 days"
+          ]
+        },
+        {
+          "id": "dwh-migration",
+          "label": [
+            "Migración con SSIS y Fabric · Ingesta de 3 h a 1 h",
+            "SSIS to Fabric migration · Ingestion from 3 hours to 1"
+          ]
+        },
+        {
+          "id": "bi-governance",
+          "label": [
+            "Caso profesional · Cómo pasaban los cambios de desarrollo a producción",
+            "Professional case · How changes moved from development to production"
+          ]
+        }
+      ],
+      "headline": [
+        "Automatización e IA empresarial",
+        "Automation & enterprise AI"
+      ],
+      "summary": [
+        "Implemento IA dentro de Microsoft Fabric y Power BI como parte de una plataforma gobernada: MCP, pipelines, modelos semánticos y reportes. El trabajo se apoya en la ingeniería de producción que ves en este sitio.",
+        "I implement AI inside Microsoft Fabric and Power BI as part of a governed platform: MCP, pipelines, semantic models and reports. The work rests on the production engineering shown across this site."
+      ]
+    },
+    {
+      "id": "monthly-data-support",
+      "n": "04",
       "title": [
         "Acompañamiento mensual de BI",
         "Monthly BI support"
