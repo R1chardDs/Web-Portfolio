@@ -14,7 +14,7 @@ I lead delivery from business requirements and semantic architecture through rep
 
 ## Selected career impact
 
-- Migrated 80+ reports hands-on and led ~150 additional migrations; post-update incidents reduced by ~90%.
+- Developed 100+ reports and audited and maintained ~300 reports; post-update incidents reduced by ~90%.
 - Reduced data ingestion from 3 hours to 1 hour and Fabric compute/capacity usage by ~50%.
 - Reduced BI release lead time from 72 hours to ~30 hours through version control and governed deployment.
 
