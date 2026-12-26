@@ -39,9 +39,9 @@
       rel="stylesheet"
     />
     <script src="theme-init.js?v=visual-20261113"></script>
-    <link rel="stylesheet" href="style.css?v=automation-ai-20261226" />
-    <script src="content.js?v=impact-figures-130-20261226" defer></script>
-    <script src="app.js?v=automation-ai-20261226" defer></script>
+    <link rel="stylesheet" href="style.css?v=consulting-upgrade-20261226" />
+    <script src="content.js?v=consulting-upgrade-20261226" defer></script>
+    <script src="app.js?v=consulting-upgrade-20261226" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -367,6 +367,69 @@
             </article>
           </div>
           <p class="footnote" data-i18n="impact.note">Development and audit counts span my career. The changes in time and capacity come from individual projects.</p>
+          <div class="psr-cases" id="professional-cases">
+            <div class="psr-heading">
+              <p class="eyebrow" data-i18n="psr.tag">PROFESSIONAL CASES</p>
+              <h3 data-i18n="psr.title">Problem, solution and result, by industry.</h3>
+              <p data-i18n="psr.body">Anonymized professional work. Each case uses only verified outcomes from my career.</p>
+            </div>
+            <div class="psr-grid">
+              <article class="psr-card">
+                <p class="psr-industry" data-i18n="psr.retail.industry">Retail</p>
+                <h4 data-i18n="psr.retail.title">Reporting that leadership can trust</h4>
+                <dl>
+                  <div>
+                    <dt data-i18n="psr.problem">Problem</dt>
+                    <dd data-i18n="psr.retail.problem">Teams needed a large set of reports, and later changes were hard to review before they reached production.</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="psr.solution">Solution</dt>
+                    <dd data-i18n="psr.retail.solution">I developed and supervised Power BI reports, then put releases under version control with Dev/Test/Prod workspaces.</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="psr.result">Result</dt>
+                    <dd data-i18n="psr.retail.result">130+ reports developed and 300+ audited and supervised. Release cycle reduced from 72 hours to 30 hours.</dd>
+                  </div>
+                </dl>
+              </article>
+              <article class="psr-card">
+                <p class="psr-industry" data-i18n="psr.distribution.industry">Distribution</p>
+                <h4 data-i18n="psr.distribution.title">Faster, more reliable data loads</h4>
+                <dl>
+                  <div>
+                    <dt data-i18n="psr.problem">Problem</dt>
+                    <dd data-i18n="psr.distribution.problem">Warehouse loads were unstable and took too long, so reports waited on the data.</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="psr.solution">Solution</dt>
+                    <dd data-i18n="psr.distribution.solution">I replaced the unstable SSIS warehouse with a Microsoft Fabric lakehouse and incremental loads, then reconciled the figures before cutover.</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="psr.result">Result</dt>
+                    <dd data-i18n="psr.distribution.result">Data ingestion reduced from 3 hours to 1 hour.</dd>
+                  </div>
+                </dl>
+              </article>
+              <article class="psr-card">
+                <p class="psr-industry" data-i18n="psr.manufacturing.industry">Manufacturing</p>
+                <h4 data-i18n="psr.manufacturing.title">Fabric capacity under control</h4>
+                <dl>
+                  <div>
+                    <dt data-i18n="psr.problem">Problem</dt>
+                    <dd data-i18n="psr.manufacturing.problem">Concurrent loads and heavy queries consumed more Fabric capacity than the operation needed.</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="psr.solution">Solution</dt>
+                    <dd data-i18n="psr.manufacturing.solution">I measured consumption, then tuned partitioning, scheduling and queries with checks before and after each load.</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="psr.result">Result</dt>
+                    <dd data-i18n="psr.manufacturing.result">Approximately 50% less Fabric compute and capacity usage.</dd>
+                  </div>
+                </dl>
+              </article>
+            </div>
+          </div>
         </div>
       </section>
       <section id="business-cases" class="section projects business-cases" aria-labelledby="business-title">
@@ -831,30 +894,71 @@
           <p class="eyebrow" data-i18n="services.tag">HOW I CAN HELP</p>
           <div class="section-heading">
             <h2 data-i18n="services.title">What does your data platform need today?</h2>
-            <p data-i18n="services.body">We start with the decision your team needs to make and agree on how to measure the improvement.</p>
+            <p data-i18n="services.body">We start with the decision your team needs to make and agree on how to measure the improvement. The work stays in Power BI and Microsoft Fabric.</p>
           </div>
+          <aside class="solo-callout" id="direct-work">
+            <p class="eyebrow" data-i18n="solo.tag">DIRECT ENGAGEMENT</p>
+            <h3 data-i18n="solo.title">You work directly with me.</h3>
+            <p data-i18n="solo.body">I am a senior consultant who designs and builds the work myself. There are no intermediaries and no junior handoffs.</p>
+          </aside>
+          <ol class="service-ladder" aria-label="Service progression">
+            <li>
+              <span>01</span>
+              <strong data-i18n="ladder.1">Audit / Health Check</strong>
+            </li>
+            <li>
+              <span>02</span>
+              <strong data-i18n="ladder.2">Reliable Data Foundation</strong>
+            </li>
+            <li>
+              <span>03</span>
+              <strong data-i18n="ladder.3">Ongoing BI Support</strong>
+            </li>
+            <li>
+              <span>04</span>
+              <strong data-i18n="ladder.4">Optional AI integrations</strong>
+            </li>
+          </ol>
           <p class="services-note" data-i18n="services.start">Everything starts with a free 30-minute call. Then I send a proposal with scope and timeline.</p>
-          <div class="offer-grid">
-            <article class="offer-card" id="bi-diagnostic">
-              <div class="offer-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="26" height="26" fill="none"
-                     stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M7 7h10M7 17h10M5 9v6m14-6v6M7 7l10 10" />
-                  <circle cx="5" cy="6" r="2" />
-                  <circle cx="19" cy="6" r="2" />
-                  <circle cx="5" cy="18" r="2" />
-                  <circle cx="19" cy="18" r="2" />
-                </svg>
-              </div>
-              <h3 data-service="0" data-field="headline">BI performance audit</h3>
+          <article class="flagship-offer" id="bi-diagnostic">
+            <div class="flagship-copy">
+              <p class="eyebrow" data-i18n="flagship.tag">ENTRY ENGAGEMENT · 2–4 WEEKS</p>
+              <h3 data-service="0" data-field="headline">BI &amp; Reporting Health Check</h3>
               <p data-service="0" data-field="summary">I trace conflicting figures and late refreshes back to their source. You get the root causes, a prioritized fix list and a way to test each improvement.</p>
               <p class="service-record" data-i18n="services.auditRecord">I’ve audited and supervised 300+ reports across my career and helped teams identify and fix performance issues.</p>
               <div class="offer-actions">
-                <a class="offer-inquiry" href="#contact-draft" data-inquiry="bi-diagnostic" data-i18n="services.cta">Discuss this service</a>
+                <a class="button primary" href="#contact-draft" data-inquiry="bi-diagnostic" data-i18n="flagship.cta">Start with the Health Check</a>
                 <a class="offer-details-link" href="#scope-bi-diagnostic" data-open-service data-i18n="services.details">View details</a>
               </div>
-            </article>
+            </div>
+            <div class="flagship-meta">
+              <div>
+                <h4 data-i18n="services.deliver">What you receive</h4>
+                <ul>
+                  <li data-service="0" data-field="items" data-item="0">A map of the sources, pipelines and models behind the process.</li>
+                  <li data-service="0" data-field="items" data-item="1">A baseline for load times, Fabric usage and discrepancies against source totals.</li>
+                  <li data-service="0" data-field="items" data-item="2">Prioritized fixes with an agreed test for each improvement.</li>
+                </ul>
+              </div>
+              <dl class="offer-fit">
+                <div>
+                  <dt data-i18n="services.timeline">Typical timeline</dt>
+                  <dd data-i18n="services.auditTimeline">2-4 weeks.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="services.needs">What I need from you</dt>
+                  <dd data-i18n="services.auditNeeds">one key report or disputed figure, read access, and a contact who knows the process.</dd>
+                </div>
+                <div>
+                  <dt data-i18n="flagship.next">Next step</dt>
+                  <dd data-i18n="flagship.nextBody">Email me or write on WhatsApp. After a 30-minute call I send a scoped proposal.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+          <div class="offer-grid offer-grid-follow">
             <article class="offer-card" id="fabric-data-engineering">
+              <p class="offer-step" data-i18n="ladder.step2">02 · Next</p>
               <div class="offer-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="26" height="26" fill="none"
                      stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -862,7 +966,7 @@
                   <path d="M3 5v12c0 1.7 3.1 3 7 3M3 11c0 1.7 3.1 3 7 3M17 5v5m-3 6h8m-3-3 3 3-3 3" />
                 </svg>
               </div>
-              <h3 data-service="1" data-field="headline">Data engineering in Fabric</h3>
+              <h3 data-service="1" data-field="headline">Reliable Data Foundation on Microsoft Fabric &amp; Power BI</h3>
               <p data-service="1" data-field="summary">I migrate your data warehouse and automate loads with incremental pipelines. Before cutover, I reconcile the figures with your team so you can keep relying on your reports.</p>
               <p class="service-record" data-i18n="services.engineeringRecord">Data ingestion reduced from 3 hours to 1 hour.</p>
               <div class="offer-actions">
@@ -870,25 +974,8 @@
                 <a class="offer-details-link" href="#scope-fabric-data-engineering" data-open-service data-i18n="services.details">View details</a>
               </div>
             </article>
-            <article class="offer-card" id="automation-ai">
-              <div class="offer-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="26" height="26" fill="none"
-                     stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="4" width="7" height="6" rx="1.2" />
-                  <rect x="14" y="4" width="7" height="6" rx="1.2" />
-                  <rect x="8.5" y="14" width="7" height="6" rx="1.2" />
-                  <path d="M10 7h4M6.5 10v2.2A2.3 2.3 0 0 0 8.8 14.5h6.4A2.3 2.3 0 0 0 17.5 12.2V10" />
-                </svg>
-              </div>
-              <h3 data-service="2" data-field="headline">Automation &amp; enterprise AI</h3>
-              <p data-service="2" data-field="summary">I implement AI inside Microsoft Fabric and Power BI as part of a governed platform: MCP, pipelines, semantic models and reports. The work rests on the production engineering shown across this site.</p>
-              <p class="service-record" data-i18n="services.aiRecord">The pipelines, migrations and BI leadership on this site are production work I delivered. AI extends that engineering and financial foundation.</p>
-              <div class="offer-actions">
-                <a class="offer-inquiry" href="#contact-draft" data-inquiry="automation-ai" data-i18n="services.cta">Discuss this service</a>
-                <a class="offer-details-link" href="#scope-automation-ai" data-open-service data-i18n="services.details">View details</a>
-              </div>
-            </article>
             <article class="offer-card" id="monthly-data-support">
+              <p class="offer-step" data-i18n="ladder.step3">03 · Then</p>
               <div class="offer-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="26" height="26" fill="none"
                      stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -898,7 +985,7 @@
                   <circle cx="12" cy="18" r="2" />
                 </svg>
               </div>
-              <h3 data-service="3" data-field="headline">Monthly BI support</h3>
+              <h3 data-service="3" data-field="headline">Ongoing BI Support &amp; Governance</h3>
               <p data-service="3" data-field="summary">I work with your team each month to resolve issues and improve the platform. We agree on priorities, and you receive tested changes with operating notes.</p>
               <p class="service-record" data-i18n="services.supportRecord">I move BI changes to production with version control and Dev/Test/Prod deployment.</p>
               <div class="offer-actions">
@@ -906,10 +993,48 @@
                 <a class="offer-details-link" href="#scope-monthly-data-support" data-open-service data-i18n="services.details">View details</a>
               </div>
             </article>
+            <article class="offer-card offer-card-optional" id="automation-ai">
+              <p class="offer-step" data-i18n="ladder.step4">04 · Optional</p>
+              <div class="offer-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none"
+                     stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="7" height="6" rx="1.2" />
+                  <rect x="14" y="4" width="7" height="6" rx="1.2" />
+                  <rect x="8.5" y="14" width="7" height="6" rx="1.2" />
+                  <path d="M10 7h4M6.5 10v2.2A2.3 2.3 0 0 0 8.8 14.5h6.4A2.3 2.3 0 0 0 17.5 12.2V10" />
+                </svg>
+              </div>
+              <h3 data-service="2" data-field="headline">Enterprise AI &amp; Automation Integrations</h3>
+              <p data-service="2" data-field="summary">When the organization requires it, I implement AI inside Microsoft Fabric and Power BI as part of a governed platform: MCP, pipelines, semantic models and reports.</p>
+              <p class="service-record" data-i18n="services.aiRecord">The pipelines, migrations and BI leadership on this site are production work I delivered. AI extends that engineering and financial foundation.</p>
+              <div class="offer-actions">
+                <a class="offer-inquiry" href="#contact-draft" data-inquiry="automation-ai" data-i18n="services.cta">Discuss this service</a>
+                <a class="offer-details-link" href="#scope-automation-ai" data-open-service data-i18n="services.details">View details</a>
+              </div>
+            </article>
           </div>
+          <section class="triggers" id="when-companies-call" aria-labelledby="triggers-title">
+            <p class="eyebrow" data-i18n="triggers.tag">WHEN COMPANIES CALL ME</p>
+            <h3 id="triggers-title" data-i18n="triggers.title">The problems that usually start the conversation.</h3>
+            <ul class="trigger-grid">
+              <li data-i18n="triggers.1">Manual reporting processes</li>
+              <li data-i18n="triggers.2">Numbers that don’t match across areas</li>
+              <li data-i18n="triggers.3">Slow Power BI refreshes</li>
+              <li data-i18n="triggers.4">High Fabric capacity costs</li>
+              <li data-i18n="triggers.5">Migrating from Excel or Tableau</li>
+            </ul>
+          </section>
+          <aside class="lead-magnet" id="audit-checklist">
+            <div>
+              <p class="eyebrow" data-i18n="magnet.tag">FREE CHECKLIST</p>
+              <h3 data-i18n="magnet.title">Power BI &amp; Microsoft Fabric Audit Checklist</h3>
+              <p data-i18n="magnet.body">A practical 1–2 page review of performance, the semantic model, refresh and ingestion, PBIP governance and Fabric capacity cost.</p>
+            </div>
+            <a class="button primary" data-checklist href="assets/PowerBI-Fabric-Audit-Checklist-EN.pdf" download data-i18n="magnet.cta">Download the checklist</a>
+          </aside>
           <section id="scope-bi-diagnostic" class="service-scope">
             <div class="dialog-body offer-scope-body">
-              <h2 data-service="0" data-field="title">BI performance audit</h2>
+              <h2 data-service="0" data-field="title">BI &amp; Reporting Health Check</h2>
               <p data-service="0" data-field="intro">If two reports disagree on margin or a refresh misses the close, I trace one number from the report to its source to find the cause.</p>
               <h3 data-i18n="services.deliver">What you receive</h3>
               <ul>
@@ -946,7 +1071,7 @@
           </section>
           <section id="scope-fabric-data-engineering" class="service-scope">
             <div class="dialog-body offer-scope-body">
-              <h2 data-service="1" data-field="title">Data engineering in Fabric</h2>
+              <h2 data-service="1" data-field="title">Reliable Data Foundation on Microsoft Fabric &amp; Power BI</h2>
               <p data-service="1" data-field="intro">If the close depends on someone combining files by hand, I can automate that workflow. When the warehouse also needs to move to Fabric, I migrate loads in stages and reconcile totals with finance before switching the reports to the new source.</p>
               <h3 data-i18n="services.deliver">What you receive</h3>
               <ul>
@@ -978,14 +1103,14 @@
               <div class="service-evidence">
                 <a class="text-link" href="#case-dwh-migration" data-service="1" data-field="proof" data-item="0">SSIS to Fabric migration · Ingestion from 3 hours to 1</a>
                 <a class="text-link" href="#case-f1-medallion" data-service="1" data-field="proof" data-item="1">Public lab · Formula 1 pipeline in Fabric</a>
-                <a class="text-link" href="#case-finance-automation" data-service="1" data-field="proof" data-item="2">Finance automation · Month-end close from 5 to 2.5 days</a>
+                <a class="text-link" href="#case-finance-automation" data-service="1" data-field="proof" data-item="2">Automated reporting · Less manual work</a>
               </div>
               <a class="offer-inquiry" href="#contact-draft" data-inquiry="fabric-data-engineering" data-i18n="services.cta">Discuss this service</a>
             </div>
           </section>
           <section id="scope-automation-ai" class="service-scope">
             <div class="dialog-body offer-scope-body">
-              <h2 data-service="2" data-field="title">Automation &amp; AI in Fabric and Power BI</h2>
+              <h2 data-service="2" data-field="title">Optional Enterprise AI &amp; Automation Integrations</h2>
               <p data-service="2" data-field="intro">If your team wants AI in the analytics platform, I implement it where the data already lives. I connect Fabric and Power BI through MCP, automate the path from ETL to the published report, and keep architecture, business rules and review under my direction. This is production engineering amplified by AI.</p>
               <h3 data-i18n="services.deliver">What you receive</h3>
               <ul>
@@ -1015,7 +1140,7 @@
               </dl>
               <h3 data-i18n="services.examples">Related cases</h3>
               <div class="service-evidence">
-                <a class="text-link" href="#case-finance-automation" data-service="2" data-field="proof" data-item="0">Finance automation · Month-end close from 5 to 2.5 days</a>
+                <a class="text-link" href="#case-finance-automation" data-service="2" data-field="proof" data-item="0">Automated reporting · Less manual work</a>
                 <a class="text-link" href="#case-dwh-migration" data-service="2" data-field="proof" data-item="1">SSIS to Fabric migration · Ingestion from 3 hours to 1</a>
                 <a class="text-link" href="#case-bi-governance" data-service="2" data-field="proof" data-item="2">Professional case · How changes moved from development to production</a>
               </div>
@@ -1024,7 +1149,7 @@
           </section>
           <section id="scope-monthly-data-support" class="service-scope">
             <div class="dialog-body offer-scope-body">
-              <h2 data-service="3" data-field="title">Monthly BI support</h2>
+              <h2 data-service="3" data-field="title">Ongoing BI Support &amp; Governance</h2>
               <p data-service="3" data-field="intro">Once the platform is in production, I work with your team on failing loads, changes awaiting release and processes that still need manual intervention.</p>
               <h3 data-i18n="services.deliver">What you receive</h3>
               <ul>
@@ -1208,7 +1333,7 @@
                           data-engineering="bi-governance"
                           data-field="title"
                         >
-                          DevOps for Power BI
+                          Retail · DevOps for Power BI
                         </h3>
                         <p
                           class=""
@@ -1323,7 +1448,7 @@
                           data-engineering="dwh-migration"
                           data-field="title"
                         >
-                          From SSIS to Microsoft Fabric
+                          Distribution · From SSIS to Microsoft Fabric
                         </h3>
                         <p
                           class=""
@@ -1438,7 +1563,7 @@
                           data-engineering="finance-automation"
                           data-field="title"
                         >
-                          Automated finance &amp; OPEX
+                          Distribution · Automated reporting
                         </h3>
                         <p
                           class=""
@@ -1453,12 +1578,12 @@
                           class=""
                           data-engineering="finance-automation"
                           data-field="signal"
-                          >5 d → 2.5 d</strong
+                          >Less manual</strong
                         ><small
                           class=""
                           data-engineering="finance-automation"
                           data-field="signalLabel"
-                          >Month-end close</small
+                          >Reporting work</small
                         >
                       </div>
                       <span class="case-expand" aria-hidden="true">+</span>
@@ -1494,8 +1619,9 @@
                           data-engineering="finance-automation"
                           data-field="result"
                         >
-                          In the related professional experience, month-end
-                          close decreased from 5 days to 2.5 days.
+                          Manual reporting was replaced with automated refresh
+                          and delivery, so teams spent less time assembling
+                          the same figures by hand.
                         </p>
                       </section>
                       <div class="case-detail-footer">
@@ -1553,7 +1679,7 @@
                           data-engineering="fabric-capacity"
                           data-field="title"
                         >
-                          Optimized Fabric capacity
+                          Manufacturing · Optimized Fabric capacity
                         </h3>
                         <p
                           class=""
@@ -2236,9 +2362,9 @@
               that teams can maintain.
             </p>
             <p class="about-owner" data-i18n="about.owner">
-              You work directly with me: we understand the problem, define what
-              is worth solving and carry the solution through implementation,
-              with documentation and knowledge transfer.
+              You work directly with me. I design and build the solution myself,
+              with no intermediaries or junior handoffs, through implementation,
+              documentation and knowledge transfer.
             </p>
             <div class="social-links">
               <a
@@ -2454,6 +2580,33 @@
           </aside>
         </div>
       </section>
+      <section id="faq" class="section faq">
+        <div class="container">
+          <p class="eyebrow" data-i18n="faq.tag">FAQ</p>
+          <div class="section-heading">
+            <h2 data-i18n="faq.title">A few answers before we talk.</h2>
+            <p data-i18n="faq.body">Timelines, licenses, access and how an engagement starts. Write to me directly when you are ready.</p>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary data-i18n="faq.q1">How long does an engagement take?</summary>
+              <p data-i18n="faq.a1">The BI &amp; Reporting Health Check takes 2–4 weeks. A Fabric and Power BI foundation is usually 4–12 weeks, delivered in stages. Ongoing support is monthly. Optional AI work is scoped after the platform is stable.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q2">Do we need Power BI or Fabric licenses?</summary>
+              <p data-i18n="faq.a2">Yes. Reports and models run in your Microsoft tenant. I work with the Power BI and Fabric licenses and capacity you already have, or help you size what the workload needs. I do not resell licenses.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q3">How do you handle data access and security?</summary>
+              <p data-i18n="faq.a3">I start with read-only access wherever possible. Permissions stay in Microsoft Entra ID, with row-level and object-level security where the data requires it. I do not copy production data into personal tools.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q4">How does an engagement start?</summary>
+              <p data-i18n="faq.a4">Email me or write on WhatsApp. We have a 30-minute conversation, then I send a proposal with scope, timeline and what I need from your team. There is no booking widget.</p>
+            </details>
+          </div>
+        </div>
+      </section>
       <section id="contact" class="section contact">
         <div class="container contact-grid">
           <div>
@@ -2466,6 +2619,7 @@
               or what you want to automate. We can start by defining the problem
               and the scope of a first engagement.
             </p>
+            <p class="about-owner contact-owner" data-i18n="solo.contact">You work directly with me. I design and build the work myself.</p>
             <div class="contact-actions">
               <a
                 class="button primary"

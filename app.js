@@ -227,6 +227,14 @@ function buildInquiryMailto(subject, body) {
         : "assets/Richard-Ampie-CV-EN.pdf";
     headerCv.lang = language;
     headerCv.hreflang = language;
+    document.querySelectorAll("[data-checklist]").forEach((link) => {
+      link.href =
+        language === "es"
+          ? "assets/Checklist-Auditoria-PowerBI-Fabric-ES.pdf"
+          : "assets/PowerBI-Fabric-Audit-Checklist-EN.pdf";
+      link.lang = language;
+      link.hreflang = language;
+    });
     for (const [field, value] of Object.entries({
       title: document.title,
       description: tr("meta.description"),
@@ -700,7 +708,7 @@ function buildInquiryMailto(subject, body) {
     );
     document
       .querySelectorAll(
-        ".section-heading, .metrics-grid, .offer-grid, .engineering-grid, .recognition, .project-grid, .about-grid, .cert-grid, .contact-grid",
+        ".section-heading, .metrics-grid, .offer-grid, .engineering-grid, .recognition, .project-grid, .about-grid, .cert-grid, .contact-grid, .flagship-offer, .psr-grid, .triggers, .lead-magnet, .faq-list, .solo-callout, .service-ladder",
       )
       .forEach((element) => {
         if (element.closest("#gallery-dialog")) return;

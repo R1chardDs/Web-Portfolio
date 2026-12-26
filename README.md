@@ -9,8 +9,9 @@ Portafolio bilingüe de consultoría independiente en datos, inteligencia de neg
 - `theme-init.js`: aplica la preferencia de tema antes de cargar los estilos.
 - `app.js`: idioma, filtros, detalles de proyectos y borrador de correo.
 - `style.css`: identidad visual y estilos responsive.
-- `assets/`: vistas previas, insignias, monograma y tarjeta social.
-- `resume.md`: resumen profesional actualizado con el CV 2026 y el puesto actual indicado por Richard.
+- `assets/`: vistas previas, insignias, monograma, tarjeta social, CVs y checklists de auditoría.
+- `assets/PowerBI-Fabric-Audit-Checklist-EN.pdf` y `assets/Checklist-Auditoria-PowerBI-Fabric-ES.pdf`: lead magnet bilingüe.
+- `resume.md`: resumen profesional actualizado con el CV y el puesto actual indicado por Richard.
 
 No requiere npm, un backend, variables de entorno ni credenciales de Power BI. El sitio no envía ni almacena consultas: los botones abren el correo o WhatsApp del visitante. Comienza en inglés y modo claro. El encabezado permite elegir español y modo oscuro; el navegador recuerda esas elecciones. El idioma y los filtros también pueden compartirse mediante `?lang=es&topic=finance&collection=community#projects`. Esta revisión usa preferencias v2 para aplicar el nuevo inicio a visitantes anteriores. Google Fonts es un recurso externo, con fuentes de respaldo del sistema.
 
